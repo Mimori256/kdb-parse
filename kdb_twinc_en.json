@@ -29837,7 +29837,7 @@
     "description": "英語で授業 1/23, 1/24:対面式、1/30, 2/6, 2/13, 2/20, 2/23:オンライン\\n英語で授業。\\n1/23, 1/24, 1/30, 2/6, 2/13, 2/20, 2/23\\nオンライン(同時双方向型)",
     "module": [
       [
-        "春C",
+        "秋C",
         "夏季休業中"
       ]
     ],
@@ -34948,7 +34948,7 @@
   "0ADL614": {
     "class_id": "0ADL614",
     "name": "Inheritance and Gift Tax",
-    "description": "01LA240と同一。\\n12/7,12/14,12/21,1/11,1/18,1/25,12/7,12/14,12/21,1/11,1/18,1/25,2/1,2/8,2/15,2/22\\nオンライン(同時双方向型)\\n非常勤講師による講義である。",
+    "description": "01LA240と同一。\\n12/7,12/14,12/21,1/11,1/18,1/25,12/7,12/14,12/21,1/11,1/18,1/25,2/1,2/8,2/15,2/22\\nオンライン(同時双方向型)\\n8限。非常勤講師による講義である。",
     "module": [
       [
         "秋B"
@@ -37931,15 +37931,15 @@
   "0AFM307": {
     "class_id": "0AFM307",
     "name": "Accounting III: Managerial Accounting",
-    "description": "The course will be taught by a different instructor in AY2026\\n英語で授業。\\n2026年度開講せず。\\n対面",
+    "description": "英語で授業。\\n1/5,1/12,1/19,1/26,2/2\\nオンライン(同時双方向型)",
     "module": [
       [
-        "通年"
+        "秋C"
       ]
     ],
     "period": [
       [
-        "随時"
+        "集中"
       ]
     ],
     "room": " "
@@ -51471,7 +51471,7 @@
   "0AL5322": {
     "class_id": "0AL5322",
     "name": "Advanced Lecture on Nuclear Safety",
-    "description": "1/20,1/21,1/22\\nオンライン(同時双方向型)",
+    "description": "1/20,1/22,1/28\\nオンライン(同時双方向型)",
     "module": [
       [
         "秋C"
@@ -61743,7 +61743,7 @@
   "0AS0102": {
     "class_id": "0AS0102",
     "name": "Study on Educational Development for Next Generation",
-    "description": "11/28,9/15\\n両日ともに3-6限",
+    "description": "11/28,9/15\\n両日ともに3-6限、11/28の教室は3A402",
     "module": [
       [
         "秋B"
@@ -63339,10 +63339,10 @@
   "0ATAD15": {
     "class_id": "0ATAD15",
     "name": "Advanced Lecture on Language Education",
-    "description": "詳細後日周知\\n対面",
+    "description": "初日は朝10時から\\n1/30,1/31\\n詳細後日周知\\n対面",
     "module": [
       [
-        "秋B"
+        "秋C"
       ]
     ],
     "period": [
@@ -134510,7 +134510,7 @@
   "8330426": {
     "class_id": "8330426",
     "name": "Overseas Language Intensive Course C: Russian",
-    "description": "グローバルコミュニケーション教育センター開設。パスポートを早めに用意すること(更新期限が切れていないか確認すること)。また研修中は危機管理を常に意識すること。\\nロシア語で授業。\\n詳細後日周知\\nG科目\\n対面",
+    "description": "グローバルコミュニケーション教育センター開設。パスポートを早めに用意すること(更新期限が切れていないか確認すること)。また研修中は危機管理を常に意識すること。\\nロシア語で授業。\\n2/19-3/22\\n詳細後日周知\\nG科目\\n対面",
     "module": [
       [
         "夏季休業中"
@@ -201316,7 +201316,7 @@
     "description": "英語で授業。\\n2/5-2/9\\n実務経験教員\\n対面\\n医学類生に限る。定員6-8名程度。定員を超過した場合は選考を実施する。",
     "module": [
       [
-        "夏季休業中"
+        "秋C"
       ]
     ],
     "period": [
