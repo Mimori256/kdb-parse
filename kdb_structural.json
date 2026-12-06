@@ -995,7 +995,7 @@
       "standard_course_year": "1・2",
       "module": "春A",
       "period": "集中",
-      "teaching_staff": "川田 琢之,栗原 克文,潮海 久雄,平山 賢太郎,山中 利晃,渡邊 絹子,岡本 裕樹,鈴木 繁元,小林 和子",
+      "teaching_staff": "法学学位プログラム(博士前期課程)各教員",
       "class_outline": "本講義では、法令・判例・文献のリサーチ方法およびリサーチに必要な基本的な知識を正確に身に付けることができるよう、各ツールを比較・評価しながら例題を混ぜて講義する。リサーチのほか、先行研究の引用作法についても解説する。",
       "remarks": "実施日程:4/1,4/2,4/3,4/5\n0AA1101と同一。\n4/1,4/2,4/3,4/5\nオンライン(同時双方向型)",
       "enrollment_application": "×",
@@ -1005,7 +1005,7 @@
       "english_name": "Legal Research & Writing",
       "subject_code": "01LA001",
       "requirement_subject_name": "法文献学",
-      "data_update_date": "2026-02-09 14:24:33",
+      "data_update_date": "2026-11-30 17:35:49",
       "room": ""
     },
     {
@@ -2421,11 +2421,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "1・2",
-      "module": "秋BC",
-      "period": "月7,8",
+      "module": "春季休業中",
+      "period": "土2,3",
       "teaching_staff": "本田 光宏",
       "class_outline": "経済のグローバル化の中で重要性の高まっている国際租税制度について、近年の動向等を踏まえて論じる。具体的には、国内源泉所得、恒久的施設、外国子会社合算税制、移転価格税制、過少資本税制・過大支払利子税制、外国税額控除制度等を取り上げる。授業は講義形式とする。",
-      "remarks": "非常勤講師\n0ADL606と同一。\n12/7,12/14,12/21,12/28,1/18",
+      "remarks": "非常勤講師\n0ADL606と同一。\n2/20,2/27,3/6,3/13,3/20",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -2433,7 +2433,7 @@
       "english_name": "International Taxation I",
       "subject_code": "01LA309",
       "requirement_subject_name": "国際課税法I",
-      "data_update_date": "2026-10-31 14:00:31",
+      "data_update_date": "2026-12-05 11:24:34",
       "room": ""
     },
     {
@@ -14172,7 +14172,7 @@
       "english_name": "Seminar in Western Philosophy II(3)A",
       "subject_code": "0ABAA84",
       "requirement_subject_name": "西洋哲学II演習(1)A",
-      "data_update_date": "2024-12-13 14:26:43",
+      "data_update_date": "2026-12-02 15:02:39",
       "room": ""
     },
     {
@@ -14802,7 +14802,7 @@
       "english_name": "Seminar in Western Philosophy II(4)A",
       "subject_code": "0ABAA86",
       "requirement_subject_name": "西洋哲学II演習(2)A",
-      "data_update_date": "2024-12-11 14:45:37",
+      "data_update_date": "2026-12-02 15:03:18",
       "room": ""
     },
     {
@@ -23022,19 +23022,40 @@
       "method": "2",
       "credits": "1.0",
       "standard_course_year": "1 - 3",
-      "module": "通年",
-      "period": "応談",
-      "teaching_staff": "木村 真生子,山中 利晃",
+      "module": "",
+      "period": "",
+      "teaching_staff": "",
       "class_outline": "原則として直近の西暦偶数年度の商事判例(前年度以前に商事法研究Iで取り上げた裁判例は対象外とする)について、参加者が報告し、参加者が討論を行う。原則として日曜日または休日に開催する予定である。授業は演習形式とする。",
-      "remarks": "西暦奇数年度開講。\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\nオンライン(同時双方向型)",
+      "remarks": "西暦奇数年度開講。\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\n西暦奇数年度開講。\n0BDL719と同一。\nオンライン(同時双方向型)",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
       "short_term_students_requirements": "",
       "english_name": "Special seminar on Commercial Law II",
-      "subject_code": "02FA721",
+      "subject_code": "0BDL719",
       "requirement_subject_name": "商事法特別研究II",
-      "data_update_date": "2025-04-26 15:55:15",
+      "data_update_date": "2026-12-05 17:39:43",
+      "room": ""
+    },
+    {
+      "class_id": "02FA722",
+      "name": "商事法特別研究I",
+      "method": "1",
+      "credits": "1.0",
+      "standard_course_year": "1 - 3",
+      "module": "通年",
+      "period": "応談",
+      "teaching_staff": "木村 真生子,山中 利晃",
+      "class_outline": "",
+      "remarks": "0BDL720と同一。",
+      "enrollment_application": "",
+      "enrollment_requirements": "",
+      "short_term_students_application": "",
+      "short_term_students_requirements": "",
+      "english_name": "Special seminar on Commercial Law I",
+      "subject_code": "0BDL720",
+      "requirement_subject_name": "商事法特別研究I",
+      "data_update_date": "2026-12-05 12:22:53",
       "room": ""
     },
     {
@@ -25239,7 +25260,7 @@
       "english_name": "Biodiversity and nature conservation",
       "subject_code": "0A00106",
       "requirement_subject_name": "生物多様性と自然保護",
-      "data_update_date": "2026-11-26 13:27:16",
+      "data_update_date": "2026-12-02 16:54:35",
       "room": ""
     },
     {
@@ -27455,7 +27476,7 @@
       "standard_course_year": "1・2",
       "module": "春A",
       "period": "集中",
-      "teaching_staff": "川田 琢之,栗原 克文,潮海 久雄,平山 賢太郎,山中 利晃,渡邊 絹子,岡本 裕樹,鈴木 繁元,小林 和子",
+      "teaching_staff": "法学学位プログラム(博士前期課程)各教員",
       "class_outline": "本講義では、法令・判例・文献のリサーチ方法およびリサーチに必要な基本的な知識を正確に身に付けることができるよう、各ツールを比較・評価しながら例題を混ぜて講義する。リサーチのほか、先行研究の引用作法についても解説する。",
       "remarks": "実施日程:4/1,4/2,4/3,4/5\n01LA001と同一。\n4/1,4/2,4/3,4/5\nオンライン(同時双方向型)",
       "enrollment_application": "×",
@@ -27465,7 +27486,7 @@
       "english_name": "Legal Research and Writing",
       "subject_code": "01LA001",
       "requirement_subject_name": "法文献学",
-      "data_update_date": "2026-02-09 14:24:33",
+      "data_update_date": "2026-11-30 17:35:49",
       "room": ""
     },
     {
@@ -28725,7 +28746,7 @@
       "english_name": "Western Philosophy II(1)A",
       "subject_code": "0ABAA80",
       "requirement_subject_name": "西洋哲学II(1)A",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:01:04",
       "room": ""
     },
     {
@@ -28746,7 +28767,7 @@
       "english_name": "Western Philosophy II(1)B",
       "subject_code": "0ABAA81",
       "requirement_subject_name": "西洋哲学II(1)B",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:01:13",
       "room": ""
     },
     {
@@ -28767,7 +28788,7 @@
       "english_name": "Western Philosophy II(2)A",
       "subject_code": "0ABAA82",
       "requirement_subject_name": "西洋哲学II(2)A",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:31:30",
       "room": ""
     },
     {
@@ -28788,7 +28809,7 @@
       "english_name": "Western Philosophy II(2)B",
       "subject_code": "0ABAA83",
       "requirement_subject_name": "西洋哲学II(2)B",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:32:13",
       "room": ""
     },
     {
@@ -28809,7 +28830,7 @@
       "english_name": "Seminar in Western Philosophy II(1)A",
       "subject_code": "0ABAA84",
       "requirement_subject_name": "西洋哲学II演習(1)A",
-      "data_update_date": "2024-12-13 14:26:43",
+      "data_update_date": "2026-12-02 15:02:39",
       "room": ""
     },
     {
@@ -28830,7 +28851,7 @@
       "english_name": "Seminar in Western Philosophy II(1)B",
       "subject_code": "0ABAA85",
       "requirement_subject_name": "西洋哲学II演習(1)B",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:02:55",
       "room": ""
     },
     {
@@ -28851,7 +28872,7 @@
       "english_name": "Seminar in Western Philosophy II(2)A",
       "subject_code": "0ABAA86",
       "requirement_subject_name": "西洋哲学II演習(2)A",
-      "data_update_date": "2024-12-11 14:45:37",
+      "data_update_date": "2026-12-02 15:03:18",
       "room": ""
     },
     {
@@ -28872,7 +28893,7 @@
       "english_name": "Seminar in Western Philosophy II(2)B",
       "subject_code": "0ABAA87",
       "requirement_subject_name": "西洋哲学II演習(2)B",
-      "data_update_date": "2025-12-15 14:00:00",
+      "data_update_date": "2026-12-02 15:03:28",
       "room": ""
     },
     {
@@ -38730,11 +38751,11 @@
       "method": "1",
       "credits": "2.0",
       "standard_course_year": "1",
-      "module": "秋C",
+      "module": "秋C春季休業中",
       "period": "集中",
-      "teaching_staff": "Rajarshi Mitra",
+      "teaching_staff": "デルガド ナーロ アウグスト リカルド",
       "class_outline": "This course is a formal introduction to Statistics. No prior knowledge of probability and statistics is required as all concepts will be developed from the ground up. We will cover a range of topics including descriptive statistics, basics of probability, random variables, distribution and density functions, sampling distributions, point estimation, standard errors, confidence intervals, and hypothesis testing and a simple  regression analysis.",
-      "remarks": "英語。オンラインで開講。\n英語で授業。\n1/12-1/15, 1/18-1/22, 1/25\nオンライン(同時双方向型)",
+      "remarks": "英語。オンラインで開講。\n英語で授業。\n1/18-1/19, 2/2, 2/4, 2/19, 2/26, 3/1, 3/3, 3/5",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -38742,7 +38763,7 @@
       "english_name": "Statistics",
       "subject_code": "0ABC423",
       "requirement_subject_name": "統計科学",
-      "data_update_date": "2026-11-25 09:34:05",
+      "data_update_date": "2026-12-03 14:45:50",
       "room": ""
     },
     {
@@ -45198,11 +45219,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "1・2",
-      "module": "秋BC",
-      "period": "月7,8",
+      "module": "春季休業中",
+      "period": "土2,3",
       "teaching_staff": "本田 光宏",
       "class_outline": "経済のグローバル化の中で重要性の高まっている国際租税制度について、近年の動向等を踏まえて論じる。具体的には、国内源泉所得、恒久的施設、外国子会社合算税制、移転価格税制、過少資本税制・過大支払利子税制、外国税額控除制度等を取り上げる。授業は講義形式とする。",
-      "remarks": "非常勤講師\n01LA309と同一。\n12/7,12/14,12/21,12/28,1/18",
+      "remarks": "非常勤講師\n01LA309と同一。\n2/20,2/27,3/6,3/13,3/20",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -45210,7 +45231,7 @@
       "english_name": "International Taxation I",
       "subject_code": "01LA309",
       "requirement_subject_name": "国際課税法I",
-      "data_update_date": "2026-10-31 14:00:31",
+      "data_update_date": "2026-12-05 11:24:34",
       "room": ""
     },
     {
@@ -53946,7 +53967,7 @@
       "english_name": "Theoretical Condensed Matter Physics I",
       "subject_code": "01BC622",
       "requirement_subject_name": "物性理論I",
-      "data_update_date": "2026-11-27 10:32:57",
+      "data_update_date": "2026-12-01 09:50:26",
       "room": ""
     },
     {
@@ -67630,7 +67651,7 @@
       "period": "集中",
       "teaching_staff": "伊達 央",
       "class_outline": "自分自身が動きまわる能力を持つ自律機械のための知能化技術である、移動ロボットの制御とメカニズム、自己位置の推定、環境認識、マップ構築とSLAM、動作計画、コントローラの構成法などについて教授する。これらを通じて、知能機能システムにおける人間・機械・ロボットシステム分野の専門知識を養う。自律移動体の技術について、論文を理解し応用システムの設計を可能とする知識と学力を身につけることを授業の到達目標とする。",
-      "remarks": "オンライン(オンデマンド型)",
+      "remarks": "2/17,18,22,23,24\nオンライン(オンデマンド型)",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -71019,7 +71040,7 @@
       "english_name": "General Biology I",
       "subject_code": "01AA030",
       "requirement_subject_name": "生物科学概論I",
-      "data_update_date": "2026-01-30 15:26:14",
+      "data_update_date": "2026-12-03 15:41:58",
       "room": ""
     },
     {
@@ -71418,7 +71439,7 @@
       "english_name": "Practical Science Writing Course",
       "subject_code": "0ANA058",
       "requirement_subject_name": "サイエンスライティング",
-      "data_update_date": "2026-06-10 10:58:41",
+      "data_update_date": "2026-12-04 13:20:00",
       "room": ""
     },
     {
@@ -75438,11 +75459,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "1・2",
-      "module": "秋B",
+      "module": "秋C",
       "period": "集中",
       "teaching_staff": "角替 敏昭,山根 崚",
       "class_outline": "地球進化科学に関する国内外の最新の研究トピックを講義する。特に受講生は現在の各研究分野の動向と今後の方向性を理解することにより、自身の研究の将来計画や研究目標、社会への貢献方法などについて考察する。本講義により、知識と理解力および問題解決能力を向上させ、理論的な思考を養い、専門領域を超えた自らの研究能力の向上に役立てる。講師未定。なお、非常勤講師予算の都合により開講されないことがある。",
-      "remarks": "12/21,12/22",
+      "remarks": "2/12-2/13",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -75450,7 +75471,7 @@
       "english_name": "Special Lecture in Earth Evolution Sciences II",
       "subject_code": "01AC406",
       "requirement_subject_name": "地球進化科学特別講義II",
-      "data_update_date": "2026-11-12 11:38:47",
+      "data_update_date": "2026-12-02 14:58:25",
       "room": ""
     },
     {
@@ -76521,7 +76542,7 @@
       "english_name": "Methodology in Meteorology",
       "subject_code": "01AC242",
       "requirement_subject_name": "気象学研究法",
-      "data_update_date": "2026-01-23 09:13:26",
+      "data_update_date": "2026-11-30 10:12:34",
       "room": ""
     },
     {
@@ -76542,7 +76563,7 @@
       "english_name": "Field and Laboratory Work in Atmospheric Sciences I",
       "subject_code": "0ANC356",
       "requirement_subject_name": "大気科学実験I",
-      "data_update_date": "2026-01-05 10:30:11",
+      "data_update_date": "2026-11-30 10:31:09",
       "room": ""
     },
     {
@@ -76563,7 +76584,7 @@
       "english_name": "Field and Laboratory Work in Atmospheric Sciences II",
       "subject_code": "0ANC357",
       "requirement_subject_name": "大気科学実験II",
-      "data_update_date": "2026-01-05 10:27:28",
+      "data_update_date": "2026-11-30 10:32:09",
       "room": ""
     },
     {
@@ -76626,7 +76647,7 @@
       "english_name": "Methodology in Geographical Information Science I",
       "subject_code": "01AC281",
       "requirement_subject_name": "空間情報科学研究法I",
-      "data_update_date": "2026-01-14 10:04:31",
+      "data_update_date": "2026-11-30 10:08:37",
       "room": ""
     },
     {
@@ -76647,7 +76668,7 @@
       "english_name": "Methodology in Geographical Information Science II",
       "subject_code": "01AC282",
       "requirement_subject_name": "空間情報科学研究法II",
-      "data_update_date": "2020-03-04 17:20:27",
+      "data_update_date": "2026-11-30 11:48:47",
       "room": ""
     },
     {
@@ -76668,7 +76689,7 @@
       "english_name": "Methodology in Geographical Information Science III",
       "subject_code": "01AC283",
       "requirement_subject_name": "空間情報科学研究法III",
-      "data_update_date": "2026-01-14 10:02:05",
+      "data_update_date": "2026-11-30 11:49:23",
       "room": ""
     },
     {
@@ -76689,7 +76710,7 @@
       "english_name": "Field and Laboratory Work in Geographical Information Science I",
       "subject_code": "0ANC366",
       "requirement_subject_name": "空間情報科学実験I",
-      "data_update_date": "2025-12-17 17:48:04",
+      "data_update_date": "2026-11-30 11:50:15",
       "room": ""
     },
     {
@@ -76710,7 +76731,7 @@
       "english_name": "Field and Laboratory Work in Geographical Information Science II",
       "subject_code": "0ANC367",
       "requirement_subject_name": "空間情報科学実験II",
-      "data_update_date": "2026-01-14 09:59:39",
+      "data_update_date": "2026-11-30 11:56:23",
       "room": ""
     },
     {
@@ -76731,7 +76752,7 @@
       "english_name": "Special Lecture in Geographical Information Science I",
       "subject_code": "01AC311",
       "requirement_subject_name": "空間情報科学特別講義",
-      "data_update_date": "2025-10-20 16:17:01",
+      "data_update_date": "2026-11-30 11:57:02",
       "room": ""
     },
     {
@@ -76752,7 +76773,7 @@
       "english_name": "Special Lecture in Geographical Information Science II",
       "subject_code": "01AC312",
       "requirement_subject_name": "空間情報科学特別講義II",
-      "data_update_date": "2022-12-28 10:57:32",
+      "data_update_date": "2026-11-30 11:57:37",
       "room": ""
     },
     {
@@ -81645,7 +81666,7 @@
       "english_name": "Advanced Lecture on Language Education",
       "subject_code": "0ATAD15",
       "requirement_subject_name": "国語教育特講",
-      "data_update_date": "2026-11-27 11:28:12",
+      "data_update_date": "2026-12-01 14:06:55",
       "room": ""
     },
     {
@@ -82727,9 +82748,9 @@
       "standard_course_year": "1・2",
       "module": "秋ABC",
       "period": "集中",
-      "teaching_staff": "金 ?辰",
+      "teaching_staff": "金 ?辰,井田 仁康",
       "class_outline": "交通地理学および教育地理学について講義する。交通地理学は、大きくは経済地理に含まれるが、研究内容によっては文化地理に含まれることもあり、極めて多様性のある研究分野である。交通地理学の研究系譜をおうことで地理学全体の研究動向もみえてくる。教育地理学については、教育現象を地理学的に見ることで、教育活動を通して地理学は何を追究する学問かが見えてくる。地理学と教育との関連性を追究し、地理が実用性のある学問であることを認識することができる。",
-      "remarks": "",
+      "remarks": "2/27,2/28",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -82737,7 +82758,7 @@
       "english_name": "Advanced Lecture on Human Geography II",
       "subject_code": "0ATAE26",
       "requirement_subject_name": "人文地理学特講II",
-      "data_update_date": "2025-01-15 11:12:12",
+      "data_update_date": "2026-12-04 15:27:31",
       "room": ""
     },
     {
@@ -84577,7 +84598,7 @@
       "period": "集中",
       "teaching_staff": "山本 容子,遠藤 優介,大? 泉",
       "class_outline": "現在展開されている理科教育学研究の最新の知見を把握し、それらについての理解を深めることを目標とする。具体的には、主に科学的知識・概念の獲得という部分に焦点を当て、そこに関係する諸側面として特に科学哲学、認識論、認知心理学研究を取り上げながら、各々について講義し、議論する。また、それらを踏まえた上で、現代理科教育論の基本的立場を再確認するとともに、今後の理科教育学研究における課題について総合的に検討する。",
-      "remarks": "詳細後日周知",
+      "remarks": "2027年2月6日(土)2-6限 7日(日)1-5限\n2/6,2/7",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -84585,7 +84606,7 @@
       "english_name": "Advanced Lecture on Science Education",
       "subject_code": "0ATAG27",
       "requirement_subject_name": "理科教育学特講",
-      "data_update_date": "2024-12-17 17:05:06",
+      "data_update_date": "2026-12-01 11:01:35",
       "room": ""
     },
     {
@@ -86979,7 +87000,7 @@
       "english_name": "Basic Seminar in Psychometrics",
       "subject_code": "01EJ115",
       "requirement_subject_name": "心理・教育統計法",
-      "data_update_date": "2025-12-17 17:03:22",
+      "data_update_date": "2026-11-30 16:22:14",
       "room": ""
     },
     {
@@ -87672,7 +87693,7 @@
       "english_name": "Lecture on Clinical Psychology for Occupational Mental Health (Support Theory and Applications in Industry and Work Area Y)",
       "subject_code": "01EJ180",
       "requirement_subject_name": "職場のメンタルヘルス",
-      "data_update_date": "2026-01-17 15:27:00",
+      "data_update_date": "2026-11-30 16:20:38",
       "room": ""
     },
     {
@@ -90024,7 +90045,7 @@
       "english_name": "Lifespan Developmental Clinical Psychology I",
       "subject_code": "0ATD301",
       "requirement_subject_name": "生涯発達臨床心理学I",
-      "data_update_date": "2025-01-14 19:16:47",
+      "data_update_date": "2026-11-30 16:22:57",
       "room": ""
     },
     {
@@ -90108,7 +90129,7 @@
       "english_name": "Occupational Mental Health",
       "subject_code": "01EJ180",
       "requirement_subject_name": "職場のメンタルヘルス",
-      "data_update_date": "2026-01-17 15:27:00",
+      "data_update_date": "2026-11-30 16:20:38",
       "room": ""
     },
     {
@@ -90129,7 +90150,7 @@
       "english_name": "Organizational Psychology",
       "subject_code": "0ATD307",
       "requirement_subject_name": "組織心理学",
-      "data_update_date": "2024-03-13 13:51:11",
+      "data_update_date": "2026-11-30 16:25:14",
       "room": ""
     },
     {
@@ -90171,7 +90192,7 @@
       "english_name": "Personality Psychology",
       "subject_code": "0ATD309",
       "requirement_subject_name": "人格心理学",
-      "data_update_date": "2025-12-15 13:58:24",
+      "data_update_date": "2026-11-30 16:21:49",
       "room": ""
     },
     {
@@ -90276,7 +90297,7 @@
       "english_name": "Helping Skills",
       "subject_code": "0ATD315",
       "requirement_subject_name": "ヘルピング・スキル",
-      "data_update_date": "2026-01-20 21:27:51",
+      "data_update_date": "2026-11-30 16:19:39",
       "room": ""
     },
     {
@@ -90360,7 +90381,7 @@
       "english_name": "Psychological Statistics",
       "subject_code": "01EJ115",
       "requirement_subject_name": "心理・教育統計法",
-      "data_update_date": "2025-12-17 17:03:22",
+      "data_update_date": "2026-11-30 16:22:14",
       "room": ""
     },
     {
@@ -90402,7 +90423,7 @@
       "english_name": "Data Analysis Methods",
       "subject_code": "01EJ118",
       "requirement_subject_name": "データ解析法",
-      "data_update_date": "2026-10-08 19:29:46",
+      "data_update_date": "2026-11-30 16:23:44",
       "room": ""
     },
     {
@@ -90423,7 +90444,7 @@
       "english_name": "Case Study Methods",
       "subject_code": "0ATD324",
       "requirement_subject_name": "事例研究法",
-      "data_update_date": "2026-03-26 17:54:44",
+      "data_update_date": "2026-11-30 16:24:13",
       "room": ""
     },
     {
@@ -90486,7 +90507,7 @@
       "english_name": "Advanced Data Analysis Methods",
       "subject_code": "0ATD331",
       "requirement_subject_name": "応用データ解析法特講",
-      "data_update_date": "2026-10-08 19:19:34",
+      "data_update_date": "2026-11-30 16:28:42",
       "room": ""
     },
     {
@@ -91536,7 +91557,7 @@
       "english_name": "Introduction to Neuroscience B",
       "subject_code": "0ATF202",
       "requirement_subject_name": "神経科学基礎論B",
-      "data_update_date": "2026-04-08 13:40:22",
+      "data_update_date": "2026-12-04 13:21:28",
       "room": ""
     },
     {
@@ -100923,7 +100944,7 @@
       "english_name": "Research Design Methodology II",
       "subject_code": "0ATS762",
       "requirement_subject_name": "研究デザイン方法論II",
-      "data_update_date": "2026-08-03 04:16:34",
+      "data_update_date": "2026-12-04 20:50:26",
       "room": ""
     },
     {
@@ -100944,7 +100965,7 @@
       "english_name": "Research Design Methodology III",
       "subject_code": "0ATS763",
       "requirement_subject_name": "研究デザイン方法論III",
-      "data_update_date": "2026-08-03 04:16:34",
+      "data_update_date": "2026-12-04 20:50:53",
       "room": ""
     },
     {
@@ -100965,7 +100986,7 @@
       "english_name": "Research Design Methodology IV",
       "subject_code": "0ATS764",
       "requirement_subject_name": "研究デザイン方法論IV",
-      "data_update_date": "2026-08-03 04:16:34",
+      "data_update_date": "2026-12-04 20:51:22",
       "room": ""
     },
     {
@@ -100986,7 +101007,7 @@
       "english_name": "Research Design Methodology V",
       "subject_code": "0ATS765",
       "requirement_subject_name": "研究デザイン方法論V",
-      "data_update_date": "2026-08-03 04:16:34",
+      "data_update_date": "2026-12-04 20:51:51",
       "room": ""
     },
     {
@@ -105951,11 +105972,11 @@
       "method": "2",
       "credits": "3.0",
       "standard_course_year": "1・2",
-      "module": "夏季休業中",
+      "module": "秋B",
       "period": "集中",
       "teaching_staff": "下田 一太",
       "class_outline": "建築遺産や周辺環境、建築と人との関係性を測量、記録し、図面化する手法について実践を通じて学ぶ。また、それらの記録や各種表現を、建築遺産やその地域の保存や活用のために利用し、提案を関係者に共有し議論する一連の過程を経験する。それらの過程において、建築遺産の研究や修復、活用における幅広い課題を理解し、建築の構造や意匠、技法の特質、建築空間の利用方法等を調査・分析する能力を養う。多様な専門的知識や技術を横断的に連携し、取り組む必要のある建築遺産の保存と活用の体験を通じて、多様な関係者と協働し、建築遺産の保護と活用に寄与することができるようにする。",
-      "remarks": "学外の建築遺産にて実施 。\n9/21-9/30\n対面",
+      "remarks": "学外の建築遺産にて実施 。\n12/10-12/21\n対面",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -105963,7 +105984,7 @@
       "english_name": "Seminar on Architectural Heritage",
       "subject_code": "01EC556",
       "requirement_subject_name": "建築遺産演習",
-      "data_update_date": "2026-05-18 15:42:01",
+      "data_update_date": "2026-11-30 16:57:30",
       "room": ""
     },
     {
@@ -115384,7 +115405,7 @@
       "period": "",
       "teaching_staff": "",
       "class_outline": "原則として直近の西暦偶数年度の商事判例(前年度以前に商事法研究Iで取り上げた裁判例は対象外とする)について、参加者が報告し、参加者が討論を行う。原則として日曜日または休日に開催する予定である。授業は演習形式とする。",
-      "remarks": "西暦奇数年度開講。\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\n西暦奇数年度開講。\nオンライン(同時双方向型)",
+      "remarks": "西暦奇数年度開講。\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\n西暦奇数年度開講。\n02FA721と同一。\nオンライン(同時双方向型)",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -115392,28 +115413,28 @@
       "english_name": "Special seminar on Commercial Law II",
       "subject_code": "0BDL719",
       "requirement_subject_name": "商事法特別研究II",
-      "data_update_date": "2025-04-25 20:03:37",
+      "data_update_date": "2026-12-05 17:39:43",
       "room": ""
     },
     {
       "class_id": "0BDL720",
       "name": "商事法特別研究I",
       "method": "1",
-      "credits": "?",
-      "standard_course_year": "?",
+      "credits": "1.0",
+      "standard_course_year": "1 - 3",
       "module": "通年",
       "period": "応談",
       "teaching_staff": "木村 真生子,山中 利晃",
       "class_outline": "",
-      "remarks": "",
+      "remarks": "02FA722と同一。",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
       "short_term_students_requirements": "",
-      "english_name": "",
+      "english_name": "Special seminar on Commercial Law I",
       "subject_code": "0BDL720",
       "requirement_subject_name": "商事法特別研究I",
-      "data_update_date": "2026-04-17 18:25:05",
+      "data_update_date": "2026-12-05 12:22:53",
       "room": ""
     },
     {
@@ -127803,7 +127824,7 @@
       "english_name": "Research Work in Field and Laboratory II",
       "subject_code": "0BNN002",
       "requirement_subject_name": "地球環境科学研究企画実習II",
-      "data_update_date": "2025-12-23 11:01:33",
+      "data_update_date": "2026-11-30 12:00:46",
       "room": ""
     },
     {
@@ -130651,7 +130672,7 @@
       "period": "集中",
       "teaching_staff": "山口 一大",
       "class_outline": "心理学研究における最先端の研究者を迎え、そのテーマについて集中的に講義を受け、議論をし、自らの研究推進に資する知識・考え方を獲得する。主として心理学全体の方法論や研究の在り方に関する世界的動向について、先端的研究者による講義・議論を通じて学ぶことを目的とする。",
-      "remarks": "西暦偶数年度開講。\n対面\nオンライン(オンデマンド型または同時双方向型)により実施",
+      "remarks": "西暦偶数年度開講。\n2/4-5\n対面\nオンライン(オンデマンド型または同時双方向型)により実施",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -132696,7 +132717,7 @@
       "english_name": "Special Lecture on Public Health I",
       "subject_code": "0BTK001",
       "requirement_subject_name": "パブリックヘルス特論I",
-      "data_update_date": "2026-01-22 09:24:54",
+      "data_update_date": "2026-12-03 12:33:08",
       "room": ""
     },
     {
@@ -132717,7 +132738,7 @@
       "english_name": "Special Lecture on Public Health II",
       "subject_code": "0BTK002",
       "requirement_subject_name": "パブリックヘルス特論II",
-      "data_update_date": "2026-01-19 11:52:35",
+      "data_update_date": "2026-12-03 12:33:51",
       "room": ""
     },
     {
@@ -132738,7 +132759,7 @@
       "english_name": "Special Lecture on Public Health III",
       "subject_code": "0BTK003",
       "requirement_subject_name": "パブリックヘルス特論III",
-      "data_update_date": "2026-01-16 11:20:26",
+      "data_update_date": "2026-12-03 12:35:25",
       "room": ""
     },
     {
@@ -132759,7 +132780,7 @@
       "english_name": "Special Lecture on Public Health IV",
       "subject_code": "0BTK004",
       "requirement_subject_name": "パブリックヘルス特論IV",
-      "data_update_date": "2026-01-16 19:06:02",
+      "data_update_date": "2026-12-03 13:10:33",
       "room": ""
     },
     {
@@ -132780,7 +132801,7 @@
       "english_name": "Special Lecture on Public Health V",
       "subject_code": "0BTK005",
       "requirement_subject_name": "パブリックヘルス特論V",
-      "data_update_date": "2026-01-15 12:37:51",
+      "data_update_date": "2026-12-03 13:11:01",
       "room": ""
     },
     {
@@ -132801,7 +132822,7 @@
       "english_name": "Special Lecture on Public Health VI",
       "subject_code": "0BTK006",
       "requirement_subject_name": "パブリックヘルス特論VI",
-      "data_update_date": "2026-01-15 14:35:13",
+      "data_update_date": "2026-12-03 13:11:14",
       "room": ""
     },
     {
@@ -142902,7 +142923,7 @@
       "english_name": "Top Runners talk on Social Issues: A Turbulent World and the Transformation of Local Communities",
       "subject_code": "1226151",
       "requirement_subject_name": "世界に挑む産業界・官界トップリーダーによる連続リレー講義:日本の未来創生I―グローバル化と日本の視座―",
-      "data_update_date": "2026-09-18 15:33:22",
+      "data_update_date": "2026-11-30 17:56:23",
       "room": ""
     },
     {
@@ -151861,7 +151882,7 @@
       "period": "集中",
       "teaching_staff": "三橋 大輔",
       "class_outline": "合気道の練習を通して、こころとからだの運用法の合理性を理解し体得することを目指す。技を通じて、気を体感したり、積極的なリラックスの状態や心身統一の状態になれることを目標とする。レポートにより、学んだことを総合的に振り返る。",
-      "remarks": "対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+      "remarks": "2/7,11\n対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -151882,7 +151903,7 @@
       "period": "集中",
       "teaching_staff": "三橋 大輔",
       "class_outline": "合気道の練習を通して、こころとからだの運用法の合理性を理解し体得することを目指す。技を通じて、気を体感したり、積極的なリラックスの状態や心身統一の状態になれることを目標とする。レポートにより、学んだことを総合的に振り返る。",
-      "remarks": "対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+      "remarks": "2/7,11\n対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -152281,7 +152302,7 @@
       "period": "集中",
       "teaching_staff": "三橋 大輔",
       "class_outline": "合気道の練習を通して、こころとからだの運用法の合理性を理解し体得することを目指す。技を通じて、気を体感したり、積極的なリラックスの状態や心身統一の状態になれることを目標とする。レポートにより、学んだことを総合的に振り返る。",
-      "remarks": "対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+      "remarks": "2/7,11\n対面\n男女別要素(接触)\nG科目\n詳細後日周知\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -163684,7 +163705,7 @@
       "period": "集中",
       "teaching_staff": "梶山 祐治",
       "class_outline": "「ロシア語基礎A」及び「ロシア語基礎B」の学習事項を踏まえて、ロシアの社会や文化を紹介するテキストを丹念に読み,確かな読解力と異文化理解能力の伸長を目指す。",
-      "remarks": "全学群対象。「基礎ロシア語A」及び「基礎ロシア語B」の履修者が望ましい。\nG科目\nオンライン(同時双方向型)",
+      "remarks": "全学群対象。「基礎ロシア語A」及び「基礎ロシア語B」の履修者が望ましい。\n1/25-1/27\nG科目\nオンライン(同時双方向型)",
       "enrollment_application": "△",
       "enrollment_requirements": "受講前に授業担当教員に連絡し受講許可を得る事",
       "short_term_students_application": "△",
@@ -169257,7 +169278,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-01-19 12:11:38",
+      "data_update_date": "2026-12-04 10:53:17",
       "room": ""
     },
     {
@@ -169299,7 +169320,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-01-19 12:14:07",
+      "data_update_date": "2026-12-04 10:56:00",
       "room": ""
     },
     {
@@ -169362,7 +169383,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-01-19 13:40:12",
+      "data_update_date": "2026-12-04 10:57:55",
       "room": ""
     },
     {
@@ -169425,7 +169446,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-01-19 13:43:31",
+      "data_update_date": "2026-12-04 10:58:59",
       "room": ""
     },
     {
@@ -169467,7 +169488,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-01-19 13:47:05",
+      "data_update_date": "2026-12-04 10:59:56",
       "room": ""
     },
     {
@@ -169614,7 +169635,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:29:48",
+      "data_update_date": "2026-12-04 11:02:28",
       "room": ""
     },
     {
@@ -169635,7 +169656,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:30:28",
+      "data_update_date": "2026-12-04 11:05:14",
       "room": ""
     },
     {
@@ -169656,7 +169677,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:30:48",
+      "data_update_date": "2026-12-04 11:07:17",
       "room": ""
     },
     {
@@ -169740,7 +169761,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:32:08",
+      "data_update_date": "2026-12-04 11:08:58",
       "room": ""
     },
     {
@@ -169761,7 +169782,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:32:26",
+      "data_update_date": "2026-12-04 11:07:55",
       "room": ""
     },
     {
@@ -169782,7 +169803,7 @@
       "english_name": "Information Literacy(Lectures)",
       "subject_code": "6101101",
       "requirement_subject_name": "情報処理(講義)",
-      "data_update_date": "2026-10-20 13:32:45",
+      "data_update_date": "2026-12-04 11:09:32",
       "room": ""
     },
     {
@@ -169866,7 +169887,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:12:14",
       "room": ""
     },
     {
@@ -169887,7 +169908,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:13:30",
       "room": ""
     },
     {
@@ -169908,7 +169929,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:16:14",
       "room": ""
     },
     {
@@ -169950,7 +169971,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-02-03 09:36:51",
+      "data_update_date": "2026-12-04 11:17:18",
       "room": ""
     },
     {
@@ -169992,7 +170013,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-03-13 14:52:45",
+      "data_update_date": "2026-12-04 11:14:54",
       "room": ""
     },
     {
@@ -170055,7 +170076,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:18:23",
       "room": ""
     },
     {
@@ -170076,7 +170097,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:19:24",
       "room": ""
     },
     {
@@ -170097,7 +170118,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2025-12-19 13:49:35",
+      "data_update_date": "2026-12-04 11:20:16",
       "room": ""
     },
     {
@@ -170118,7 +170139,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:21:16",
       "room": ""
     },
     {
@@ -170139,7 +170160,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:23:39",
       "room": ""
     },
     {
@@ -170160,7 +170181,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 14:35:18",
+      "data_update_date": "2026-12-04 11:24:39",
       "room": ""
     },
     {
@@ -170181,7 +170202,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 11:25:54",
       "room": ""
     },
     {
@@ -170202,7 +170223,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2025-12-18 17:04:18",
+      "data_update_date": "2026-12-04 14:45:47",
       "room": ""
     },
     {
@@ -170223,7 +170244,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:48:24",
       "room": ""
     },
     {
@@ -170307,7 +170328,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:49:51",
       "room": ""
     },
     {
@@ -170391,7 +170412,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:50:45",
       "room": ""
     },
     {
@@ -170412,7 +170433,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:51:33",
       "room": ""
     },
     {
@@ -170433,7 +170454,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 14:41:12",
+      "data_update_date": "2026-12-04 14:52:53",
       "room": ""
     },
     {
@@ -170475,7 +170496,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 14:42:26",
+      "data_update_date": "2026-12-04 14:54:16",
       "room": ""
     },
     {
@@ -170517,7 +170538,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 14:43:22",
+      "data_update_date": "2026-12-04 14:55:48",
       "room": ""
     },
     {
@@ -170538,7 +170559,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 14:53:13",
+      "data_update_date": "2026-12-04 14:57:58",
       "room": ""
     },
     {
@@ -170685,7 +170706,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:58:47",
       "room": ""
     },
     {
@@ -170706,7 +170727,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 14:59:47",
       "room": ""
     },
     {
@@ -170853,7 +170874,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:01:02",
       "room": ""
     },
     {
@@ -170874,7 +170895,7 @@
       "english_name": "Information Literacy (Exercises)",
       "subject_code": "6401102",
       "requirement_subject_name": "情報リテラシー(演習)",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:02:18",
       "room": ""
     },
     {
@@ -170979,7 +171000,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:04:13",
       "room": ""
     },
     {
@@ -171084,7 +171105,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2025-12-19 09:18:53",
+      "data_update_date": "2026-12-04 15:05:10",
       "room": ""
     },
     {
@@ -171126,7 +171147,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2025-12-19 09:20:11",
+      "data_update_date": "2026-12-04 15:06:31",
       "room": ""
     },
     {
@@ -171168,7 +171189,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:07:36",
       "room": ""
     },
     {
@@ -171210,7 +171231,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:08:53",
       "room": ""
     },
     {
@@ -171315,7 +171336,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 15:18:06",
+      "data_update_date": "2026-12-04 15:10:26",
       "room": ""
     },
     {
@@ -171483,7 +171504,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2025-12-19 09:47:08",
+      "data_update_date": "2026-12-04 15:11:23",
       "room": ""
     },
     {
@@ -171504,7 +171525,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:16:21",
       "room": ""
     },
     {
@@ -171525,7 +171546,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:17:10",
       "room": ""
     },
     {
@@ -171630,7 +171651,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:18:02",
       "room": ""
     },
     {
@@ -171672,7 +171693,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-03-18 11:07:47",
+      "data_update_date": "2026-12-04 15:19:21",
       "room": ""
     },
     {
@@ -171693,7 +171714,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2025-12-19 10:01:58",
+      "data_update_date": "2026-12-04 15:28:24",
       "room": ""
     },
     {
@@ -171756,7 +171777,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2025-12-19 10:04:25",
+      "data_update_date": "2026-12-04 15:29:32",
       "room": ""
     },
     {
@@ -171777,7 +171798,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:30:44",
       "room": ""
     },
     {
@@ -171945,7 +171966,7 @@
       "english_name": "Data Science",
       "subject_code": "6501102",
       "requirement_subject_name": "データサイエンス",
-      "data_update_date": "2026-01-19 12:00:00",
+      "data_update_date": "2026-12-04 15:31:30",
       "room": ""
     },
     {
@@ -172033,132 +172054,6 @@
       "room": ""
     },
     {
-      "class_id": "8030306",
-      "name": "海外英語研修I-a",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 4",
-      "module": "春C",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication I-a",
-      "subject_code": "8030306",
-      "requirement_subject_name": "海外英語研修I-a",
-      "data_update_date": "2025-10-07 16:06:11",
-      "room": ""
-    },
-    {
-      "class_id": "8030406",
-      "name": "海外英語研修I-b",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 4",
-      "module": "夏季休業中",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication I-b",
-      "subject_code": "8030406",
-      "requirement_subject_name": "海外英語研修I-b",
-      "data_update_date": "2025-10-07 16:12:57",
-      "room": ""
-    },
-    {
-      "class_id": "8030506",
-      "name": "海外英語研修I-c",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 4",
-      "module": "夏季休業中",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication I-c",
-      "subject_code": "8030506",
-      "requirement_subject_name": "海外英語研修I-c",
-      "data_update_date": "2025-10-07 16:14:18",
-      "room": ""
-    },
-    {
-      "class_id": "8030606",
-      "name": "海外英語研修II-a",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 3",
-      "module": "春季休業中",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "春季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication II-a",
-      "subject_code": "8030606",
-      "requirement_subject_name": "海外英語研修II-a",
-      "data_update_date": "2025-10-07 16:15:20",
-      "room": ""
-    },
-    {
-      "class_id": "8030706",
-      "name": "海外英語研修II-b",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 3",
-      "module": "春季休業中",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "春季休業中の4週間を利用して英語圏の大学にて英語研修を行い、英語の4技能の強化をはかる。併せて、現地大学生や他国からの学生との交流、ホームステイ、地域ボランティアといったアクティビティを通じて、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication II-b",
-      "subject_code": "8030706",
-      "requirement_subject_name": "海外英語研修II-b",
-      "data_update_date": "2025-10-07 16:16:20",
-      "room": ""
-    },
-    {
-      "class_id": "8030806",
-      "name": "海外英語研修II-c",
-      "method": "6",
-      "credits": "3.0",
-      "standard_course_year": "1 - 3",
-      "module": "春季休業中",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "春季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。",
-      "remarks": "授業形態は未定\n2025/10/3 開講中止決定",
-      "enrollment_application": "×",
-      "enrollment_requirements": "",
-      "short_term_students_application": "×",
-      "short_term_students_requirements": "",
-      "english_name": "English Language Training and Intercultural Communication II-c",
-      "subject_code": "8030806",
-      "requirement_subject_name": "海外英語研修II-c",
-      "data_update_date": "2025-10-07 16:17:17",
-      "room": ""
-    },
-    {
       "class_id": "8042104",
       "name": "海外武者修行",
       "method": "4",
@@ -172185,11 +172080,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "1・2",
-      "module": "春季休業中",
+      "module": "秋C",
       "period": "集中",
-      "teaching_staff": "今井 勇",
+      "teaching_staff": "長尾 宗典,二ノ宮 幹太",
       "class_outline": "日本の歴史について、重要なトピックを取り上げ、学修する。",
-      "remarks": "(人文・文化学群開設)履修は, 留学生および外国滞在期間5年以上の帰国生徒に限る。令和元年度以前に1B26511の単位を既に修得している学生は履修不可。【受講制限数40名】\nオンライン(同時双方向型)\n詳細はmanabaやシラバスを参照のこと。",
+      "remarks": "(人文・文化学群開設)履修は, 留学生および外国滞在期間5年以上の帰国生徒に限る。令和元年度以前に1B26511の単位を既に修得している学生は履修不可。【受講制限数40名】\n2/6,2/7,2/13\nオンライン(同時双方向型)\n詳細はmanabaやシラバスを参照のこと。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -172197,7 +172092,7 @@
       "english_name": "Japanese History",
       "subject_code": "8049911",
       "requirement_subject_name": "日本の歴史",
-      "data_update_date": "2025-12-22 11:16:31",
+      "data_update_date": "2026-12-02 15:21:04",
       "room": ""
     },
     {
@@ -173049,7 +172944,7 @@
       "module": "春学期",
       "period": "随時",
       "teaching_staff": "福嶋 美佐子,MENA Aaron,LIU Soraya",
-      "class_outline": "春学期ないし夏季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人大学院生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。",
+      "class_outline": "春学期ないし夏季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人学生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。",
       "remarks": "履修登録の方法は担当教員の指示に従うこと。学生側から登録できないので注意。(多文化共修・推進企画会議企画) 成績確定は、学期末になることに注意。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
@@ -173058,7 +172953,7 @@
       "english_name": "Problem solving through multicultural co-learning (in Japan) I-A",
       "subject_code": "8331303",
       "requirement_subject_name": "多文化共修による課題解決実習(国内)I-A",
-      "data_update_date": "2026-10-20 15:57:28",
+      "data_update_date": "2026-12-02 15:42:18",
       "room": ""
     },
     {
@@ -173070,7 +172965,7 @@
       "module": "秋学期",
       "period": "応談",
       "teaching_staff": "福嶋 美佐子,小野 裕子,阿部 淳一 ピーター,MENA Aaron,LIU Soraya,野村 名可男",
-      "class_outline": "秋学期ないし春季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人大学院生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。",
+      "class_outline": "秋学期ないし春季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人学生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。",
       "remarks": "履修登録の方法は担当教員の指示に従うこと。学生側から登録できないので注意。 成績確定は、学期末になることに注意。",
       "enrollment_application": "×",
       "enrollment_requirements": "",
@@ -173079,7 +172974,7 @@
       "english_name": "Problem solving through multicultural co-learning (in Japan) I-B",
       "subject_code": "8331353",
       "requirement_subject_name": "多文化共修による課題解決実習(国内)I-B",
-      "data_update_date": "2026-11-10 11:27:42",
+      "data_update_date": "2026-12-02 15:42:42",
       "room": ""
     },
     {
@@ -173111,7 +173006,7 @@
       "standard_course_year": "1 - 4",
       "module": "秋学期",
       "period": "随時",
-      "teaching_staff": "福嶋 美佐子,朝倉 雅史,田中 怜,松原 康介,森尾 貴広,MENA Aaron,LIU Soraya,入江 賢児,石賀 康博,田 暁潔",
+      "teaching_staff": "福嶋 美佐子,朝倉 雅史,田中 怜,松原 康介,森尾 貴広,MENA Aaron,LIU Soraya,入江 賢児,石賀 康博,田 暁潔,榎本 靖士",
       "class_outline": "秋学期ないし春季休業期間に海外協定校等を共修の場とし、本学の日本人学生と現地学生、海外企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。",
       "remarks": "履修登録の方法は担当教員の指示に従うこと。学生側から登録できないので注意。(多文化共修・推進企画会議企画) 成績確定は、学期末になることに注意。",
       "enrollment_application": "×",
@@ -173121,7 +173016,7 @@
       "english_name": "Problem solving through multicultural co-learning (overseas) I-B",
       "subject_code": "8331453",
       "requirement_subject_name": "多文化共修による課題解決実習(海外)I-B",
-      "data_update_date": "2026-11-24 10:50:02",
+      "data_update_date": "2026-11-30 16:40:21",
       "room": ""
     },
     {
@@ -176725,7 +176620,7 @@
       "period": "集中",
       "teaching_staff": "花屋 哲郎",
       "class_outline": "いじめや不登校等、児童生徒の諸課題は、厳しい状況にあります。複雑多様化する児童生徒への課題に適切に対応することは重要ですが、課題対応にとどまらない発達支持的生徒指導の重要性が高まっています。学力や社会性、情緒、進学や就業への準備といった児童生徒の総合的な発達を促すには、望ましい学校風土の構築が要になります。このような学校風土の構築を目指す発達支持的生徒指導は、学校教育の基盤とされています。本授業では、2022年に改訂された『生徒指導提要』を参照しながら、重層的支援構造の理論をはじめ、発達支持的生徒指導や課題予防的生徒指導、困難課題対応的生徒指導の具体的な取組みや方法、校内の組織体制、さらには外部との連携・協働について、考えていきます。",
-      "remarks": "対面\n1-5限",
+      "remarks": "2/13,14\n対面\n1-5限",
       "enrollment_application": "△",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -176733,7 +176628,7 @@
       "english_name": "Student Guidance",
       "subject_code": "9801421",
       "requirement_subject_name": "生徒指導・教育相談I",
-      "data_update_date": "2025-10-08 04:44:57",
+      "data_update_date": "2026-11-30 10:43:25",
       "room": ""
     },
     {
@@ -188472,7 +188367,7 @@
       "english_name": "Introduction to Anglo-American Literature I",
       "subject_code": "AC50B01",
       "requirement_subject_name": "英語圏文学論I",
-      "data_update_date": "2026-11-26 16:40:34",
+      "data_update_date": "2026-12-03 13:35:49",
       "room": ""
     },
     {
@@ -188493,7 +188388,7 @@
       "english_name": "Introduction to Anglo-American Literature II",
       "subject_code": "AC50B11",
       "requirement_subject_name": "英語圏文学論II",
-      "data_update_date": "2026-08-14 15:33:00",
+      "data_update_date": "2026-12-03 13:38:48",
       "room": ""
     },
     {
@@ -188514,7 +188409,7 @@
       "english_name": "Introduction to Anglo-American Literature III",
       "subject_code": "AC50B21",
       "requirement_subject_name": "英語圏文学論III",
-      "data_update_date": "2025-12-17 12:23:28",
+      "data_update_date": "2026-12-03 13:39:14",
       "room": ""
     },
     {
@@ -188745,7 +188640,7 @@
       "english_name": "Introductory Study in Communication and Culture",
       "subject_code": "AC50G31",
       "requirement_subject_name": "情報文化概論",
-      "data_update_date": "2024-12-24 12:40:06",
+      "data_update_date": "2026-11-29 18:24:56",
       "room": ""
     },
     {
@@ -188829,7 +188724,7 @@
       "english_name": "Introductory Seminar in Japanese and Asian Studies I",
       "subject_code": "AC51562",
       "requirement_subject_name": "日本・アジア領域専門導入基礎演習I",
-      "data_update_date": "2025-08-20 17:26:49",
+      "data_update_date": "2026-12-02 14:58:48",
       "room": ""
     },
     {
@@ -189249,7 +189144,7 @@
       "english_name": "English for Specific Purposes II-1",
       "subject_code": "AC53122",
       "requirement_subject_name": "専門英語II-1",
-      "data_update_date": "2026-08-16 17:39:26",
+      "data_update_date": "2026-12-04 12:44:10",
       "room": ""
     },
     {
@@ -189270,7 +189165,7 @@
       "english_name": "English for Specific Purposes II-2",
       "subject_code": "AC53132",
       "requirement_subject_name": "専門英語II-2",
-      "data_update_date": "2026-09-29 17:18:03",
+      "data_update_date": "2026-12-04 12:42:51",
       "room": ""
     },
     {
@@ -189312,7 +189207,7 @@
       "english_name": "English for Specific Purposes II-4",
       "subject_code": "AC53152",
       "requirement_subject_name": "専門英語II-4",
-      "data_update_date": "2026-09-29 17:41:54",
+      "data_update_date": "2026-12-04 12:41:25",
       "room": ""
     },
     {
@@ -189417,7 +189312,7 @@
       "english_name": "Chinese for Specialized Subjects",
       "subject_code": "AC54422",
       "requirement_subject_name": "専門中国語",
-      "data_update_date": "2026-04-06 11:53:27",
+      "data_update_date": "2026-12-02 16:50:32",
       "room": ""
     },
     {
@@ -190992,7 +190887,7 @@
       "english_name": "Asian Peoples and Cultures II",
       "subject_code": "AC60K11",
       "requirement_subject_name": "アジアの民族と文化II",
-      "data_update_date": "2025-12-17 12:17:01",
+      "data_update_date": "2026-12-02 15:01:36",
       "room": ""
     },
     {
@@ -191265,7 +191160,7 @@
       "english_name": "Japanese and Asian Studies: Special Topics I",
       "subject_code": "AC60N01",
       "requirement_subject_name": "日本・アジア領域特論I",
-      "data_update_date": "2025-08-19 22:17:08",
+      "data_update_date": "2026-12-02 15:02:35",
       "room": ""
     },
     {
@@ -191286,7 +191181,7 @@
       "english_name": "Japanese and Asian Studies: Special Topics II",
       "subject_code": "AC60N11",
       "requirement_subject_name": "日本・アジア領域特論II",
-      "data_update_date": "2025-08-19 22:18:03",
+      "data_update_date": "2026-12-02 15:02:50",
       "room": ""
     },
     {
@@ -191454,7 +191349,7 @@
       "english_name": "Anglo-American Studies IV",
       "subject_code": "AC61A31",
       "requirement_subject_name": "英語圏文学・文化研究IV",
-      "data_update_date": "2025-10-21 15:52:00",
+      "data_update_date": "2026-12-04 12:32:40",
       "room": ""
     },
     {
@@ -191496,7 +191391,7 @@
       "english_name": "Studies in English Culture: Special Topic I",
       "subject_code": "AC61B01",
       "requirement_subject_name": "イギリス文化特講I",
-      "data_update_date": "2025-12-17 12:23:28",
+      "data_update_date": "2026-12-02 15:03:44",
       "room": ""
     },
     {
@@ -191517,7 +191412,7 @@
       "english_name": "Studies in English Culture: Special Topic II",
       "subject_code": "AC61B11",
       "requirement_subject_name": "イギリス文化特講II",
-      "data_update_date": "2025-10-21 15:51:21",
+      "data_update_date": "2026-12-02 15:04:01",
       "room": ""
     },
     {
@@ -191538,7 +191433,7 @@
       "english_name": "Studies in American Culture: Special Topic I",
       "subject_code": "AC61B21",
       "requirement_subject_name": "アメリカ文化特講I",
-      "data_update_date": "2025-12-17 12:23:28",
+      "data_update_date": "2026-12-02 15:04:15",
       "room": ""
     },
     {
@@ -191559,7 +191454,7 @@
       "english_name": "Canadian Studies: Special Topic I",
       "subject_code": "AC61B41",
       "requirement_subject_name": "カナダ文化特講I",
-      "data_update_date": "2025-10-21 15:54:19",
+      "data_update_date": "2026-12-02 15:04:32",
       "room": ""
     },
     {
@@ -191580,7 +191475,7 @@
       "english_name": "Canadian Studies: Special Topic II",
       "subject_code": "AC61B51",
       "requirement_subject_name": "カナダ文化特講II",
-      "data_update_date": "2025-10-21 15:54:40",
+      "data_update_date": "2026-12-04 12:34:20",
       "room": ""
     },
     {
@@ -191643,7 +191538,7 @@
       "english_name": "Seminar in Anglo-American Studies III",
       "subject_code": "AC61C22",
       "requirement_subject_name": "英語圏文学・文化演習III",
-      "data_update_date": "2026-01-19 15:04:35",
+      "data_update_date": "2026-12-04 12:48:19",
       "room": ""
     },
     {
@@ -193743,7 +193638,7 @@
       "english_name": "Seminar in Comparative Literature II",
       "subject_code": "AC63C12",
       "requirement_subject_name": "比較文学演習II",
-      "data_update_date": "2025-12-18 19:14:44",
+      "data_update_date": "2026-12-02 15:08:14",
       "room": ""
     },
     {
@@ -194457,7 +194352,7 @@
       "english_name": "Advanced Studies in Culture III",
       "subject_code": "AC64A21",
       "requirement_subject_name": "先端文化学研究III",
-      "data_update_date": "2026-09-10 17:43:12",
+      "data_update_date": "2026-12-02 15:10:09",
       "room": ""
     },
     {
@@ -194562,7 +194457,7 @@
       "english_name": "Advanced Studies in Culture IX",
       "subject_code": "AC64A71",
       "requirement_subject_name": "先端文化学研究VIII",
-      "data_update_date": "2025-09-18 20:44:46",
+      "data_update_date": "2026-12-02 15:09:41",
       "room": ""
     },
     {
@@ -194919,7 +194814,7 @@
       "english_name": "Culture and Media in Consumer Society",
       "subject_code": "AC64E21",
       "requirement_subject_name": "広告文化論",
-      "data_update_date": "2026-11-24 16:30:38",
+      "data_update_date": "2026-11-29 18:25:35",
       "room": ""
     },
     {
@@ -195150,7 +195045,7 @@
       "english_name": "Seminar in Communications and Society 3",
       "subject_code": "AC64F62",
       "requirement_subject_name": "情報社会論演習3",
-      "data_update_date": "2026-11-24 16:34:01",
+      "data_update_date": "2026-11-29 18:26:31",
       "room": ""
     },
     {
@@ -196078,6 +195973,27 @@
       "room": ""
     },
     {
+      "class_id": "AC66053",
+      "name": "比較文化国際研修VI",
+      "method": "3",
+      "credits": "3.0",
+      "standard_course_year": "1 - 4",
+      "module": "秋C春季休業中",
+      "period": "集中",
+      "teaching_staff": "五月女 颯",
+      "class_outline": "ジョージア・イリア国立大学と本学の共修による、ジョージアと日本の多文化共修活動。本学学生をジョージア(トビリシ、クタイシ、バトゥミ)に派遣し、多文化共修活動を行う。",
+      "remarks": "英語、日本語、ジョージア語で授業。希望者多数の場合は人数制限を行う。比較文化学類生を優先する。\n英語で授業。\n1/14,1/28,2/11-13,2/15-17,2/22\n対面",
+      "enrollment_application": "×",
+      "enrollment_requirements": "",
+      "short_term_students_application": "×",
+      "short_term_students_requirements": "",
+      "english_name": "International Pracicum in Comparative Culture VI",
+      "subject_code": "AC66053",
+      "requirement_subject_name": "比較文化国際研修VI",
+      "data_update_date": "2026-12-02 15:36:46",
+      "room": ""
+    },
+    {
       "class_id": "AC66102",
       "name": "比較文化国際演習I",
       "method": "2",
@@ -196410,7 +196326,7 @@
       "english_name": "Seminar in Planning a Graduation Thesis: Japanese and Asian Studies I",
       "subject_code": "AC67002",
       "requirement_subject_name": "日本・アジア領域卒業論文基礎演習I",
-      "data_update_date": "2026-08-03 04:16:35",
+      "data_update_date": "2026-12-02 15:18:55",
       "room": ""
     },
     {
@@ -196431,7 +196347,7 @@
       "english_name": "Seminar in Planning a Graduation Thesis: Japanese and Asian Studies II",
       "subject_code": "AC67012",
       "requirement_subject_name": "日本・アジア領域卒業論文基礎演習II",
-      "data_update_date": "2026-08-03 04:16:35",
+      "data_update_date": "2026-12-02 15:19:10",
       "room": ""
     },
     {
@@ -196452,7 +196368,7 @@
       "english_name": "Seminar in Planning a Graduation Thesis: Anglo-American and European Atudies I",
       "subject_code": "AC67022",
       "requirement_subject_name": "英米・ヨーロッパ領域卒業論文基礎演習I",
-      "data_update_date": "2026-04-27 09:45:44",
+      "data_update_date": "2026-12-02 15:19:32",
       "room": ""
     },
     {
@@ -196473,7 +196389,7 @@
       "english_name": "Seminar in Planning a Graduation Thesis: Anglo-American and European Atudies II",
       "subject_code": "AC67032",
       "requirement_subject_name": "英米・ヨーロッパ領域卒業論文基礎演習II",
-      "data_update_date": "2026-04-27 09:46:16",
+      "data_update_date": "2026-12-02 15:19:57",
       "room": ""
     },
     {
@@ -200005,6 +199921,27 @@
       "room": ""
     },
     {
+      "class_id": "BB11231",
+      "name": "環境社会学",
+      "method": "1",
+      "credits": "1.0",
+      "standard_course_year": "2 - 4",
+      "module": "秋C",
+      "period": "集中",
+      "teaching_staff": "富井 久義,目黒 茜",
+      "class_outline": "本授業は、人間と自然・環境との相互作用について社会学的な研究を紹介するとともに、里山をめぐる具体的な事例から、近現代社会において環境問題や地域社会のあり方がどのように問われてきたのかを検討していく。",
+      "remarks": "2/3-2/5\n対面",
+      "enrollment_application": "×",
+      "enrollment_requirements": "受講前に授業担当教員に連絡し受講許可を得る事",
+      "short_term_students_application": "△",
+      "short_term_students_requirements": "受講前に授業担当教員に連絡し受講許可を得る事",
+      "english_name": "Envionmental Sociology",
+      "subject_code": "BB11231",
+      "requirement_subject_name": "環境社会学",
+      "data_update_date": "2026-12-04 15:22:29",
+      "room": ""
+    },
+    {
       "class_id": "BB11251",
       "name": "知識社会学",
       "method": "1",
@@ -200044,27 +199981,6 @@
       "subject_code": "BB11291",
       "requirement_subject_name": "文化社会学",
       "data_update_date": "2025-10-07 12:10:13",
-      "room": ""
-    },
-    {
-      "class_id": "BB11331",
-      "name": "環境社会学",
-      "method": "1",
-      "credits": "2.0",
-      "standard_course_year": "2 - 4",
-      "module": "秋C",
-      "period": "集中",
-      "teaching_staff": "",
-      "class_outline": "本授業は、人間と自然・環境との相互作用について社会学的な研究を紹介するとともに、里山をめぐる具体的な事例から、近現代社会において環境問題や地域社会のあり方がどのように問われてきたのかを検討していく。",
-      "remarks": "2/3-2/5\n対面",
-      "enrollment_application": "×",
-      "enrollment_requirements": "受講前に授業担当教員に連絡し受講許可を得る事",
-      "short_term_students_application": "△",
-      "short_term_students_requirements": "受講前に授業担当教員に連絡し受講許可を得る事",
-      "english_name": "Environmental Sociology",
-      "subject_code": "BB11331",
-      "requirement_subject_name": "環境社会学",
-      "data_update_date": "2026-11-18 18:46:26",
       "room": ""
     },
     {
@@ -200211,7 +200127,7 @@
       "english_name": "Rural Sociology",
       "subject_code": "EC24051",
       "requirement_subject_name": "農村社会学",
-      "data_update_date": "2026-10-13 13:26:33",
+      "data_update_date": "2026-12-02 17:13:56",
       "room": ""
     },
     {
@@ -200379,7 +200295,7 @@
       "english_name": "Introductory Study in Communication and Culture",
       "subject_code": "AC50G31",
       "requirement_subject_name": "情報文化概論",
-      "data_update_date": "2024-12-24 12:40:06",
+      "data_update_date": "2026-11-29 18:24:56",
       "room": ""
     },
     {
@@ -202971,11 +202887,11 @@
       "method": "1",
       "credits": "2.0",
       "standard_course_year": "2 - 4",
-      "module": "秋BC",
+      "module": "秋BC\n春季休業中",
       "period": "集中",
       "teaching_staff": "田部井 滉平,山本 英弘",
       "class_outline": "政治現象を理解するためには、何が起きているのかを的確に捉えるとともに、その背景や要因について考えることが重要である。政治学の実証研究は、こうした記述や説明に関する問いに対して、資料やデータを根拠に答えようとするものである。その研究から得られる知見を適切に理解し、評価するためには、用いられた根拠と、そこから結論に至る推論の過程を吟味する必要がある。\n本授業では、政治学における経験的研究の基本的な考え方を学ぶ。具体的には、研究上の問いの設定、記述的推論、概念化と測定、理論と仮説、因果推論、事例研究などを取り上げる。量的研究と質的研究の双方を視野に入れ、講義や具体的な研究事例の検討、議論を通じて、実証研究を支える方法論的な考え方への理解を深める。\nこれらの学習を通じて、政治学の研究を批判的に読み解き、その妥当性や限界を検討する力を養うとともに、将来的に自ら問いを立て、主体的に研究に取り組むための基礎を身につける。",
-      "remarks": "12/2,12/9,12/16,1/6,1/20,1/27,2/3,2/10\n対面",
+      "remarks": "12/16,1/6,1/20,1/27,2/3,2/10,2/17,2/22\n対面",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -202983,7 +202899,7 @@
       "english_name": "Special Lecture on Political Science II",
       "subject_code": "BB31291",
       "requirement_subject_name": "政治学特講II",
-      "data_update_date": "2026-11-19 17:07:19",
+      "data_update_date": "2026-12-01 09:34:19",
       "room": ""
     },
     {
@@ -203319,7 +203235,7 @@
       "english_name": "Political Behavior",
       "subject_code": "BB31651",
       "requirement_subject_name": "政治行動論",
-      "data_update_date": "2026-11-12 13:52:42",
+      "data_update_date": "2026-12-04 09:02:15",
       "room": ""
     },
     {
@@ -203496,11 +203412,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "1 - 4",
-      "module": "秋C",
+      "module": "秋C\n春季休業中",
       "period": "集中",
       "teaching_staff": "高橋 秀直,福住 多一,屋敷 利紀",
       "class_outline": "金融の実像、金融・貨幣の将来、そして経済学とゲーム理論の視点に基づいた文理融合型の金融リテラシーを、バランスよく身につける.",
-      "remarks": "1/6,1/20,1/27,2/3,2/10\nオンライン(対面併用型)",
+      "remarks": "1/6,1/20,1/27,2/3,2/17\nオンライン(対面併用型)",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -203508,7 +203424,7 @@
       "english_name": "Introduction to Modern Finance",
       "subject_code": "BB410A1",
       "requirement_subject_name": "現代金融概論",
-      "data_update_date": "2026-10-16 12:09:51",
+      "data_update_date": "2026-11-30 16:20:52",
       "room": ""
     },
     {
@@ -204705,7 +204621,7 @@
       "english_name": "Globalization and Development",
       "subject_code": "BE22471",
       "requirement_subject_name": "Globalization and Development",
-      "data_update_date": "2026-04-20 15:50:18",
+      "data_update_date": "2026-12-01 14:21:19",
       "room": ""
     },
     {
@@ -205503,7 +205419,7 @@
       "english_name": "International Financial Institutions and Economic Development in Southeast Asia",
       "subject_code": "BE22292",
       "requirement_subject_name": "International Financial Institutions and Economic Development in Emerging Economies in SOutheast Asia (Part 1)",
-      "data_update_date": "2025-12-24 16:10:38",
+      "data_update_date": "2026-12-02 09:53:31",
       "room": ""
     },
     {
@@ -208212,7 +208128,7 @@
       "english_name": "Contemporary World Politics",
       "subject_code": "BE21121",
       "requirement_subject_name": "Contemporary World Politics",
-      "data_update_date": "2026-04-20 15:50:57",
+      "data_update_date": "2026-12-01 14:04:07",
       "room": ""
     },
     {
@@ -208233,7 +208149,7 @@
       "english_name": "Introduction to Programming",
       "subject_code": "BE21131",
       "requirement_subject_name": "Introduction to Information Processing",
-      "data_update_date": "2023-12-28 11:03:42",
+      "data_update_date": "2026-12-01 12:11:11",
       "room": ""
     },
     {
@@ -208401,7 +208317,7 @@
       "english_name": "Academic Discussion Seminar",
       "subject_code": "BE21511",
       "requirement_subject_name": "Academic Discussion Seminar II",
-      "data_update_date": "2026-10-08 10:08:25",
+      "data_update_date": "2026-12-01 13:25:44",
       "room": ""
     },
     {
@@ -208443,7 +208359,7 @@
       "english_name": "Introduction to Economics",
       "subject_code": "BE21861",
       "requirement_subject_name": "Principles of Economics",
-      "data_update_date": "2023-12-28 11:15:14",
+      "data_update_date": "2026-12-01 12:05:53",
       "room": ""
     },
     {
@@ -208569,7 +208485,7 @@
       "english_name": "Comparative Law I: Legal Traditions and Cultures",
       "subject_code": "BE22161",
       "requirement_subject_name": "Comparative Law I: Legal Traditions and Cultures",
-      "data_update_date": "2023-12-28 11:18:57",
+      "data_update_date": "2026-12-01 12:09:49",
       "room": ""
     },
     {
@@ -208590,7 +208506,7 @@
       "english_name": "Comparative Law II: History and Methods",
       "subject_code": "BE22171",
       "requirement_subject_name": "Comparative Law II: History and Methods",
-      "data_update_date": "2024-12-16 16:00:53",
+      "data_update_date": "2026-12-01 12:10:10",
       "room": ""
     },
     {
@@ -208611,7 +208527,7 @@
       "english_name": "Japanese Law I: Introduction to Japanese Law",
       "subject_code": "BE22181",
       "requirement_subject_name": "Japanese Law I: Introduction to Japanese Law",
-      "data_update_date": "2024-01-31 11:48:54",
+      "data_update_date": "2026-12-01 12:10:35",
       "room": ""
     },
     {
@@ -208632,7 +208548,7 @@
       "english_name": "Japanese Law II: The Supreme Court of Japan",
       "subject_code": "BE22191",
       "requirement_subject_name": "Japanese Law II",
-      "data_update_date": "2024-12-27 16:30:07",
+      "data_update_date": "2026-12-01 12:10:55",
       "room": ""
     },
     {
@@ -208737,7 +208653,7 @@
       "english_name": "International Financial Institutions and Economic Development in Southeast Asia",
       "subject_code": "BE22292",
       "requirement_subject_name": "International Financial Institutions and Economic Development in Emerging Economies in SOutheast Asia (Part 1)",
-      "data_update_date": "2025-12-24 16:10:38",
+      "data_update_date": "2026-12-02 09:53:31",
       "room": ""
     },
     {
@@ -208863,7 +208779,7 @@
       "english_name": "Globalization and Development",
       "subject_code": "BE22471",
       "requirement_subject_name": "Globalization and Development",
-      "data_update_date": "2026-04-20 15:50:18",
+      "data_update_date": "2026-12-01 14:21:19",
       "room": ""
     },
     {
@@ -209010,7 +208926,7 @@
       "english_name": "International Polar Law",
       "subject_code": "BE22691",
       "requirement_subject_name": "International Polar Law",
-      "data_update_date": "2024-12-26 13:35:39",
+      "data_update_date": "2026-12-02 13:29:34",
       "room": ""
     },
     {
@@ -209199,7 +209115,7 @@
       "english_name": "Psychology of Family Violence",
       "subject_code": "BE22981",
       "requirement_subject_name": "G30 Special Lecture VIII",
-      "data_update_date": "2026-05-19 10:43:53",
+      "data_update_date": "2026-12-01 14:20:58",
       "room": ""
     },
     {
@@ -220329,7 +220245,7 @@
       "english_name": "English for Specialized Subjects II",
       "subject_code": "EC14112",
       "requirement_subject_name": "専門語学(英語)II",
-      "data_update_date": "2026-11-04 15:47:40",
+      "data_update_date": "2026-12-02 17:02:28",
       "room": ""
     },
     {
@@ -221022,7 +220938,7 @@
       "english_name": "Rural Sociology",
       "subject_code": "EC24051",
       "requirement_subject_name": "農村社会学",
-      "data_update_date": "2026-10-13 13:26:33",
+      "data_update_date": "2026-12-02 17:13:56",
       "room": ""
     },
     {
@@ -221274,7 +221190,7 @@
       "english_name": "Forest Resource Economics",
       "subject_code": "EC25071",
       "requirement_subject_name": "森林資源経済学",
-      "data_update_date": "2026-01-13 16:18:53",
+      "data_update_date": "2026-12-02 17:18:47",
       "room": ""
     },
     {
@@ -225989,7 +225905,7 @@
       "standard_course_year": "3・4",
       "module": "秋B",
       "period": "集中",
-      "teaching_staff": "田中 康平",
+      "teaching_staff": "田中 康平,堤 之恭",
       "class_outline": "本講義では,非常勤講師による最近の地球進化学に関わる様々な研究成果について紹介する.",
       "remarks": "西暦偶数年度開講。\n12/12-12/13\n対面",
       "enrollment_application": "×",
@@ -225999,7 +225915,7 @@
       "english_name": "Special Lecture on Geology II",
       "subject_code": "EE31461",
       "requirement_subject_name": "地質学特別講義II",
-      "data_update_date": "2026-11-13 06:00:58",
+      "data_update_date": "2026-12-01 09:23:52",
       "room": ""
     },
     {
@@ -227238,7 +227154,7 @@
       "english_name": "Vegetation Ecology",
       "subject_code": "EG50061",
       "requirement_subject_name": "Vegetation Ecology",
-      "data_update_date": "2026-11-16 18:20:33",
+      "data_update_date": "2026-11-30 09:18:53",
       "room": ""
     },
     {
@@ -227469,7 +227385,7 @@
       "english_name": "Soil Science",
       "subject_code": "EG60101",
       "requirement_subject_name": "Soil Science",
-      "data_update_date": "2025-12-15 15:15:22",
+      "data_update_date": "2026-11-30 09:21:02",
       "room": ""
     },
     {
@@ -228486,11 +228402,11 @@
       "method": "1",
       "credits": "1.0",
       "standard_course_year": "2 - 4",
-      "module": "通年",
+      "module": "秋C",
       "period": "集中",
       "teaching_staff": "呉羽 正昭,堤 純,山下 亜紀郎",
       "class_outline": "地球科学の特定のトピックに関する知識や最近の動向を紹介・解説する.",
-      "remarks": "2026年開講予定.英語プログラム(地球科学)の学生を優先する.英語プログラム以外の学生は講師の許可が必要.最大20名.\n2026年度より3年おき開講。\n英語で授業。\n対面",
+      "remarks": "2026年開講予定.英語プログラム(地球科学)の学生を優先する.英語プログラム以外の学生は講師の許可が必要.最大20名.\n2026年度より3年おき開講。\n英語で授業。\n1/28-1/29\n対面",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -228784,7 +228700,7 @@
       "period": "集中",
       "teaching_staff": "森本 健弘,岩井 優祈",
       "class_outline": "The goal of this course is to provide experience and background in a variety of field methods used by researchers in geoenvironmental sciences. The course will focus on hands-on field techniques for data gathering (observation, measurement, and others), mapping, and data analysis.",
-      "remarks": "Offered in 2026. This course is offered every 3 years. Permission by teachers.\n2026年度より3年おき開講。\n英語で授業。\n2/7-2/10\n対面",
+      "remarks": "Offered in 2026. This course is offered every 3 years. Permission by teachers.\n2026年度より3年おき開講。\n英語で授業。\n1/18, 2/3, 2/7-2/10\n対面",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "×",
@@ -228792,7 +228708,7 @@
       "english_name": "Field Work in Geoenvironmental Science III",
       "subject_code": "EG91223",
       "requirement_subject_name": "地球環境学野外実験III",
-      "data_update_date": "2026-10-08 15:36:22",
+      "data_update_date": "2026-11-30 09:19:05",
       "room": ""
     },
     {
@@ -244164,7 +244080,7 @@
       "english_name": "Electromagnetics Engineering",
       "subject_code": "FG55761",
       "requirement_subject_name": "電磁力工学",
-      "data_update_date": "2024-12-25 17:31:58",
+      "data_update_date": "2026-12-02 18:46:51",
       "room": ""
     },
     {
@@ -244500,7 +244416,7 @@
       "english_name": "Introduction to Energy Studies",
       "subject_code": "BC12511",
       "requirement_subject_name": "エネルギー学入門",
-      "data_update_date": "2026-01-28 15:17:35",
+      "data_update_date": "2026-12-02 19:02:51",
       "room": ""
     },
     {
@@ -245109,7 +245025,7 @@
       "english_name": "Electromagnetics Engineering",
       "subject_code": "FG55761",
       "requirement_subject_name": "電磁力工学",
-      "data_update_date": "2024-12-25 17:31:58",
+      "data_update_date": "2026-12-02 18:46:51",
       "room": ""
     },
     {
@@ -245298,7 +245214,7 @@
       "english_name": "Introduction to Energy Studies",
       "subject_code": "BC12511",
       "requirement_subject_name": "エネルギー学入門",
-      "data_update_date": "2026-01-28 15:17:35",
+      "data_update_date": "2026-12-02 19:02:51",
       "room": ""
     },
     {
@@ -252249,7 +252165,7 @@
       "english_name": "Data Structures and Algorithms",
       "subject_code": "GC12401",
       "requirement_subject_name": "データ構造とアルゴリズム",
-      "data_update_date": "2026-11-06 09:58:32",
+      "data_update_date": "2026-12-02 17:27:45",
       "room": ""
     },
     {
@@ -252417,7 +252333,7 @@
       "english_name": "Mathematics for Informatics C",
       "subject_code": "GC21301",
       "requirement_subject_name": "情報数学III",
-      "data_update_date": "2022-09-02 10:55:10",
+      "data_update_date": "2026-12-04 12:01:32",
       "room": ""
     },
     {
@@ -260943,7 +260859,7 @@
       "english_name": "Practical Applications of Online Content and Tools",
       "subject_code": "HE36221",
       "requirement_subject_name": "実践的オンラインコンテンツ・ツール活用論",
-      "data_update_date": "2024-12-05 21:25:09",
+      "data_update_date": "2026-12-01 11:50:07",
       "room": ""
     },
     {
@@ -261678,7 +261594,7 @@
       "english_name": "Genetic Testing and Chromosome Analysis",
       "subject_code": "HE41241",
       "requirement_subject_name": "遺伝子検査学",
-      "data_update_date": "2026-08-03 04:16:35",
+      "data_update_date": "2026-12-01 11:51:50",
       "room": ""
     },
     {
@@ -262237,7 +262153,7 @@
       "period": "月・金1,2\n月1,2",
       "teaching_staff": "森尾 貴広,秋山 肇,シン ラジーブ クマル,クマル パンカジ,? 岩博",
       "class_outline": "Students look at global issues from various perspectives through this course. First, we discuss what global issues are and share a basic perspective. It then considers specific issues based on sustainable development goals (SDGs).",
-      "remarks": "英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262245,7 +262161,7 @@
       "english_name": "General Introduction to Global Issues",
       "subject_code": "VB10001",
       "requirement_subject_name": "General Introduction to Global Issues",
-      "data_update_date": "2025-09-19 15:45:37",
+      "data_update_date": "2026-12-01 14:10:42",
       "room": ""
     },
     {
@@ -262258,7 +262174,7 @@
       "period": "水2-4",
       "teaching_staff": "大庭 良介,ジャクタ ブルノ ダニエル フィリップ,秋山 肇,守谷 優希",
       "class_outline": "Students will study 1) academic writing and presentation, 2) philosophy of methodology, and 3) the basis of research and policy recommendation, which form the foundation for identifying and addressing global challenges. Through this, they will acquire fundamental literacy and skills for observing, understanding, and expressing objects and concepts.",
-      "remarks": "英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
       "enrollment_application": "×",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262266,7 +262182,7 @@
       "english_name": "Methodology for Global Issues",
       "subject_code": "VB10011",
       "requirement_subject_name": "Methodology for Global Issues",
-      "data_update_date": "2026-09-15 09:35:49",
+      "data_update_date": "2026-12-01 14:11:34",
       "room": ""
     },
     {
@@ -262405,7 +262321,7 @@
       "period": "火1,2\n集中",
       "teaching_staff": "森尾 貴広,辻村 真貴,吉川 賢,新保 奈穂美,松本 忠,Giles Sioen Bruno,釜江 陽一,雷 中方,廣田 充,内田 太郎,豊福 雅典,ヤバール モスタセロ ヘルムート,水野谷 剛,横井 智之",
       "class_outline": "This course aims at acquiring fundamental knowledge to understand global issues from environmental viewpoints. On Tuesdays, students will be required to read the designated textbook on basics of earth environmental sciences together and give presentation on the contents. On the intensive classes, students will learn examples to deepen insights on actual global issues through lectures by experts.",
-      "remarks": "英語で授業。\n10/6-12/22\n主専攻必修科目。\n対面(オンライン併用型)\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n10/6-12/22\n主専攻必修科目。\n対面(オンライン併用型)\ninterdepartmental course",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262413,7 +262329,7 @@
       "english_name": "Literacy in Global Issues (Environment)",
       "subject_code": "VB20001",
       "requirement_subject_name": "Literacy in Global Issues (Environment)",
-      "data_update_date": "2026-10-16 12:04:02",
+      "data_update_date": "2026-12-01 14:12:13",
       "room": ""
     },
     {
@@ -262426,7 +262342,7 @@
       "period": "水5,6\n金5,6\n応談",
       "teaching_staff": "森尾 貴広",
       "class_outline": "This series of seminars aims at providing basic knowledge and skills to solve global issues in the fields of “Earth Environment” and “Risk and Security” through the PBL (Problem Based Learning) method. In the first part students will learn history and theories related to environmental problems and disaster resilience. Second, students will acquire methodologies that are useful to analyze phenomena that cause global issues. Third, students will conduct fieldwork and apply the knowledge from lecture to understand problems and suggest solution for target area. Lastly, students will present the achievement of group work.",
-      "remarks": "英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262434,7 +262350,7 @@
       "english_name": "Seminars on Global Issues A-I",
       "subject_code": "VB20012",
       "requirement_subject_name": "Seminars on Global Issues A-I",
-      "data_update_date": "2026-10-16 11:53:38",
+      "data_update_date": "2026-12-01 14:09:18",
       "room": ""
     },
     {
@@ -262510,7 +262426,7 @@
       "period": "火3,4\n火5,6\n木1,2",
       "teaching_staff": "秋山 肇,佐々木 萌",
       "class_outline": "This course focuses on specific approaches to the global issues of social diversity-inclusion as well as human health-wellbeing. Taking concrete examples, students can deepen basic knowledge of the global governance and well-being.",
-      "remarks": "英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262518,7 +262434,7 @@
       "english_name": "Literacy in Global Issues (Human)",
       "subject_code": "VB30001",
       "requirement_subject_name": "Literacy in Global Issues (Human)",
-      "data_update_date": "2026-10-16 12:06:19",
+      "data_update_date": "2026-12-01 14:12:57",
       "room": ""
     },
     {
@@ -262531,7 +262447,7 @@
       "period": "水4,5\n金4,5",
       "teaching_staff": "大庭 良介,秋山 肇,矢田 竣太郎,トゴバタラ ガンチメゲ,守谷 優希,タスタンベコワ クアニシ,秋山 知宏,関 洋平",
       "class_outline": "This seminar-based course addresses global issues in the BPGI Human domain from two complementary perspectives: Social Diversity and Inclusion, and Health & Wellness. \nIn the Social Diversity and Inclusion component, students examine contemporary social issues through perspectives from the humanities and social sciences, discuss how such issues emerge in different contexts, and explore possible approaches to addressing them. \nIn the Health & Wellness component, students study public health, health information science, and molecular-based medicine. They learn to understand health problems at population, information, cellular, and molecular levels and to critically interpret relevant evidence, documents, and data. \nAcross both components, students engage in discussion, reflection, research, presentations, and other seminar activities. By the end of the course, they are expected to integrate knowledge and perspectives from multiple fields and formulate an initial solution, action plan, and/or research idea for a real-world global issue.",
-      "remarks": "英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
+      "remarks": "Number of non-BPGI students: up to 10\n英語で授業。\n主専攻必修科目。\n対面\ninterdepartmental course",
       "enrollment_application": "",
       "enrollment_requirements": "",
       "short_term_students_application": "",
@@ -262539,7 +262455,7 @@
       "english_name": "Seminars on Global Issues B-I",
       "subject_code": "VB30012",
       "requirement_subject_name": "Seminars on Global Issues B-I",
-      "data_update_date": "2026-10-16 11:58:19",
+      "data_update_date": "2026-12-01 14:09:57",
       "room": ""
     },
     {
@@ -263579,7 +263495,7 @@
       "standard_course_year": "2",
       "module": "秋AB",
       "period": "金2",
-      "teaching_staff": "麻見 直美,下山 寛之,矢島 克彦",
+      "teaching_staff": "麻見 直美,下山 寛之,矢島 克彦,内沢 彰子",
       "class_outline": "競技力を高めるための食生活、および健康の維持増進と食生活について学ぶ",
       "remarks": "240人を越える場合は、運動栄養学I履修済の学生を優先する\n対面",
       "enrollment_application": "",
@@ -263589,7 +263505,7 @@
       "english_name": "Exercise NutritionII",
       "subject_code": "W650401",
       "requirement_subject_name": "健康と食生活",
-      "data_update_date": "2026-10-13 15:15:36",
+      "data_update_date": "2026-12-02 09:45:41",
       "room": ""
     },
     {
@@ -263936,7 +263852,7 @@
       "standard_course_year": "2",
       "module": "秋AB",
       "period": "水2",
-      "teaching_staff": "川村 卓,仲澤 眞,秋山 央,雨宮 怜,成? 和弥",
+      "teaching_staff": "川村 卓,仲澤 眞,秋山 央,雨宮 怜,成? 和弥,原口 一",
       "class_outline": "スポーツ・体育・健康に関する多様な専門領域で活躍している社会人との交流と、具体的な進路の検討および就職への準備を通して、自己と社会に関する理解を深め、自分の将来やキャリアについて実践的に考える。",
       "remarks": "必修授業の後半は3クラスに分かれる。体育専門学群生のみ受講可 「スポーツキャリア形成I」、「スポーツキャリア形成II」、「スポーツキャリア形成III」を必修とする体育専門学生のうち、未修得科目がある場合には、「スポーツキャリア形成A」「スポーツキャリア形成B」「スポーツキャリア形成」から不足単位数分履修すること。ただし、「スポーツキャリア形成」は3科目すべて未履修の学生に限り履修可。\nCDP\n対面(オンライン併用型)",
       "enrollment_application": "",
@@ -263946,7 +263862,7 @@
       "english_name": "Career Development with Sport B",
       "subject_code": "W852001",
       "requirement_subject_name": "スポーツキャリアデザイン",
-      "data_update_date": "2026-11-19 22:56:43",
+      "data_update_date": "2026-12-02 09:44:34",
       "room": ""
     },
     {
@@ -267590,7 +267506,7 @@
       "standard_course_year": "1",
       "module": "秋AB",
       "period": "水3",
-      "teaching_staff": "麻見 直美,下山 寛之,海老名 慧",
+      "teaching_staff": "麻見 直美,下山 寛之,海老名 慧,内沢 彰子",
       "class_outline": "運動・スポーツと栄養・食生活の基礎を学ぶ",
       "remarks": "350人程度を上限とし超える場合は、体育専門学群生を優先し、他学群学生は抽選とする。\n対面\nオンライン(オンデマンド型)",
       "enrollment_application": "",
@@ -267600,7 +267516,7 @@
       "english_name": "Exercise Nutrition",
       "subject_code": "W840401",
       "requirement_subject_name": "運動栄養生化学",
-      "data_update_date": "2026-10-09 15:55:39",
+      "data_update_date": "2026-12-02 09:45:16",
       "room": ""
     },
     {

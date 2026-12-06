@@ -1912,16 +1912,16 @@
   "01LA309": {
     "class_id": "01LA309",
     "name": "International Taxation I",
-    "description": "非常勤講師\\n0ADL606と同一。\\n12/7,12/14,12/21,12/28,1/18",
+    "description": "非常勤講師\\n0ADL606と同一。\\n2/20,2/27,3/6,3/13,3/20",
     "module": [
       [
-        "秋BC"
+        "夏季休業中"
       ]
     ],
     "period": [
       [
-        "月7",
-        "月8"
+        "土2",
+        "土3"
       ]
     ],
     "room": " "
@@ -17824,7 +17824,23 @@
   "02FA721": {
     "class_id": "02FA721",
     "name": "Special seminar on Commercial Law II",
-    "description": "西暦奇数年度開講。\\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\\nオンライン(同時双方向型)",
+    "description": "西暦奇数年度開講。\\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\\n西暦奇数年度開講。\\n0BDL719と同一。\\nオンライン(同時双方向型)",
+    "module": [
+      [
+        "通年"
+      ]
+    ],
+    "period": [
+      [
+        "随時"
+      ]
+    ],
+    "room": " "
+  },
+  "02FA722": {
+    "class_id": "02FA722",
+    "name": "Special seminar on Commercial Law I",
+    "description": "0BDL720と同一。",
     "module": [
       [
         "通年"
@@ -29917,10 +29933,11 @@
   "0ABC423": {
     "class_id": "0ABC423",
     "name": "Statistics",
-    "description": "英語。オンラインで開講。\\n英語で授業。\\n1/12-1/15, 1/18-1/22, 1/25\\nオンライン(同時双方向型)",
+    "description": "英語。オンラインで開講。\\n英語で授業。\\n1/18-1/19, 2/2, 2/4, 2/19, 2/26, 3/1, 3/3, 3/5",
     "module": [
       [
-        "秋C"
+        "秋C",
+        "夏季休業中"
       ]
     ],
     "period": [
@@ -34898,16 +34915,16 @@
   "0ADL606": {
     "class_id": "0ADL606",
     "name": "International Taxation I",
-    "description": "非常勤講師\\n01LA309と同一。\\n12/7,12/14,12/21,12/28,1/18",
+    "description": "非常勤講師\\n01LA309と同一。\\n2/20,2/27,3/6,3/13,3/20",
     "module": [
       [
-        "秋BC"
+        "夏季休業中"
       ]
     ],
     "period": [
       [
-        "月7",
-        "月8"
+        "土2",
+        "土3"
       ]
     ],
     "room": " "
@@ -52423,7 +52440,7 @@
   "0AL5517": {
     "class_id": "0AL5517",
     "name": "Autonomous Mobile Robotics",
-    "description": "オンライン(オンデマンド型)",
+    "description": "2/17,18,22,23,24\\nオンライン(オンデマンド型)",
     "module": [
       [
         "夏季休業中"
@@ -58496,10 +58513,10 @@
   "0ANC021": {
     "class_id": "0ANC021",
     "name": "Special Lecture in Earth Evolution Sciences II",
-    "description": "12/21,12/22",
+    "description": "2/12-2/13",
     "module": [
       [
-        "秋B"
+        "秋C"
       ]
     ],
     "period": [
@@ -64184,7 +64201,7 @@
   "0ATAE26": {
     "class_id": "0ATAE26",
     "name": "Advanced Lecture on Human Geography II",
-    "description": "",
+    "description": "2/27,2/28",
     "module": [
       [
         "秋ABC"
@@ -65630,7 +65647,7 @@
   "0ATAG27": {
     "class_id": "0ATAG27",
     "name": "Advanced Lecture on Science Education",
-    "description": "詳細後日周知",
+    "description": "2027年2月6日(土)2-6限 7日(日)1-5限\\n2/6,2/7",
     "module": [
       [
         "秋C"
@@ -82849,10 +82866,10 @@
   "0ATV302": {
     "class_id": "0ATV302",
     "name": "Seminar on Architectural Heritage",
-    "description": "学外の建築遺産にて実施 。\\n9/21-9/30\\n対面",
+    "description": "学外の建築遺産にて実施 。\\n12/10-12/21\\n対面",
     "module": [
       [
-        "通年"
+        "秋B"
       ]
     ],
     "period": [
@@ -90168,7 +90185,7 @@
   "0BDL719": {
     "class_id": "0BDL719",
     "name": "Special seminar on Commercial Law II",
-    "description": "西暦奇数年度開講。\\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\\n西暦奇数年度開講。\\nオンライン(同時双方向型)",
+    "description": "西暦奇数年度開講。\\n原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。\\n西暦奇数年度開講。\\n02FA721と同一。\\nオンライン(同時双方向型)",
     "module": [
       [
         "通年"
@@ -90183,8 +90200,8 @@
   },
   "0BDL720": {
     "class_id": "0BDL720",
-    "name": "",
-    "description": "",
+    "name": "Special seminar on Commercial Law I",
+    "description": "02FA722と同一。",
     "module": [
       [
         "通年"
@@ -101840,7 +101857,7 @@
   "0BTB021": {
     "class_id": "0BTB021",
     "name": "Current Issues in Psychology D1",
-    "description": "西暦偶数年度開講。\\n対面\\nオンライン(オンデマンド型または同時双方向型)により実施",
+    "description": "西暦偶数年度開講。\\n2/4-5\\n対面\\nオンライン(オンデマンド型または同時双方向型)により実施",
     "module": [
       [
         "夏季休業中"
@@ -118260,7 +118277,7 @@
   "2600283": {
     "class_id": "2600283",
     "name": "Aikido",
-    "description": "対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+    "description": "2/7,11\\n対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
     "module": [
       [
         "秋C"
@@ -118276,7 +118293,7 @@
   "2600303": {
     "class_id": "2600303",
     "name": "Aikido",
-    "description": "対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+    "description": "2/7,11\\n対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
     "module": [
       [
         "秋C"
@@ -118580,7 +118597,7 @@
   "2800343": {
     "class_id": "2800343",
     "name": "Aikido",
-    "description": "対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
+    "description": "2/7,11\\n対面\\n男女別要素(接触)\\nG科目\\n詳細後日周知\\n受講を希望する学生は、オリエンテーションに必ず出席してください、詳細は体育センターHPで確認してください。",
     "module": [
       [
         "秋C"
@@ -127335,7 +127352,7 @@
   "3565012": {
     "class_id": "3565012",
     "name": "Advanced Russian Reading B",
-    "description": "全学群対象。「基礎ロシア語A」及び「基礎ロシア語B」の履修者が望ましい。\\nG科目\\nオンライン(同時双方向型)",
+    "description": "全学群対象。「基礎ロシア語A」及び「基礎ロシア語B」の履修者が望ましい。\\n1/25-1/27\\nG科目\\nオンライン(同時双方向型)",
     "module": [
       [
         "夏季休業中"
@@ -133954,102 +133971,6 @@
     ],
     "room": " "
   },
-  "8030306": {
-    "class_id": "8030306",
-    "name": "English Language Training and Intercultural Communication I-a",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "春C"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
-  "8030406": {
-    "class_id": "8030406",
-    "name": "English Language Training and Intercultural Communication I-b",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "通年"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
-  "8030506": {
-    "class_id": "8030506",
-    "name": "English Language Training and Intercultural Communication I-c",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "通年"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
-  "8030606": {
-    "class_id": "8030606",
-    "name": "English Language Training and Intercultural Communication II-a",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "夏季休業中"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
-  "8030706": {
-    "class_id": "8030706",
-    "name": "English Language Training and Intercultural Communication II-b",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "夏季休業中"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
-  "8030806": {
-    "class_id": "8030806",
-    "name": "English Language Training and Intercultural Communication II-c",
-    "description": "授業形態は未定\\n2025/10/3 開講中止決定",
-    "module": [
-      [
-        "夏季休業中"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
-      ]
-    ],
-    "room": " "
-  },
   "8042104": {
     "class_id": "8042104",
     "name": "Overseas Study Tour",
@@ -134069,10 +133990,10 @@
   "8049911": {
     "class_id": "8049911",
     "name": "Japanese History",
-    "description": "(人文・文化学群開設)履修は, 留学生および外国滞在期間5年以上の帰国生徒に限る。令和元年度以前に1B26511の単位を既に修得している学生は履修不可。【受講制限数40名】\\nオンライン(同時双方向型)\\n詳細はmanabaやシラバスを参照のこと。",
+    "description": "(人文・文化学群開設)履修は, 留学生および外国滞在期間5年以上の帰国生徒に限る。令和元年度以前に1B26511の単位を既に修得している学生は履修不可。【受講制限数40名】\\n2/6,2/7,2/13\\nオンライン(同時双方向型)\\n詳細はmanabaやシラバスを参照のこと。",
     "module": [
       [
-        "夏季休業中"
+        "秋C"
       ]
     ],
     "period": [
@@ -137636,7 +137557,7 @@
   "9801441": {
     "class_id": "9801441",
     "name": "Student Guidance",
-    "description": "対面\\n1-5限",
+    "description": "2/13,14\\n対面\\n1-5限",
     "module": [
       [
         "秋C"
@@ -152568,6 +152489,23 @@
     ],
     "room": " "
   },
+  "AC66053": {
+    "class_id": "AC66053",
+    "name": "International Pracicum in Comparative Culture VI",
+    "description": "英語、日本語、ジョージア語で授業。希望者多数の場合は人数制限を行う。比較文化学類生を優先する。\\n英語で授業。\\n1/14,1/28,2/11-13,2/15-17,2/22\\n対面",
+    "module": [
+      [
+        "秋C",
+        "夏季休業中"
+      ]
+    ],
+    "period": [
+      [
+        "集中"
+      ]
+    ],
+    "room": " "
+  },
   "AC66102": {
     "class_id": "AC66102",
     "name": "International Seminar in Comparative Culture I",
@@ -155699,6 +155637,22 @@
     ],
     "room": " "
   },
+  "BB11231": {
+    "class_id": "BB11231",
+    "name": "Envionmental Sociology",
+    "description": "2/3-2/5\\n対面",
+    "module": [
+      [
+        "秋C"
+      ]
+    ],
+    "period": [
+      [
+        "集中"
+      ]
+    ],
+    "room": " "
+  },
   "BB11251": {
     "class_id": "BB11251",
     "name": "Sociology of Knowledge",
@@ -155728,22 +155682,6 @@
     "period": [
       [
         "随時"
-      ]
-    ],
-    "room": " "
-  },
-  "BB11331": {
-    "class_id": "BB11331",
-    "name": "Environmental Sociology",
-    "description": "2/3-2/5\\n対面",
-    "module": [
-      [
-        "秋C"
-      ]
-    ],
-    "period": [
-      [
-        "集中"
       ]
     ],
     "room": " "
@@ -158082,10 +158020,13 @@
   "BB31291": {
     "class_id": "BB31291",
     "name": "Special Lecture on Political Science II",
-    "description": "12/2,12/9,12/16,1/6,1/20,1/27,2/3,2/10\\n対面",
+    "description": "12/16,1/6,1/20,1/27,2/3,2/10,2/17,2/22\\n対面",
     "module": [
       [
         "秋BC"
+      ],
+      [
+        "夏季休業中"
       ]
     ],
     "period": [
@@ -158500,10 +158441,13 @@
   "BB410A1": {
     "class_id": "BB410A1",
     "name": "Introduction to Modern Finance",
-    "description": "1/6,1/20,1/27,2/3,2/10\\nオンライン(対面併用型)",
+    "description": "1/6,1/20,1/27,2/3,2/17\\nオンライン(対面併用型)",
     "module": [
       [
         "秋C"
+      ],
+      [
+        "夏季休業中"
       ]
     ],
     "period": [
@@ -178379,10 +178323,10 @@
   "EG90181": {
     "class_id": "EG90181",
     "name": "Topics on Geoscience D",
-    "description": "2026年開講予定.英語プログラム(地球科学)の学生を優先する.英語プログラム以外の学生は講師の許可が必要.最大20名.\\n2026年度より3年おき開講。\\n英語で授業。\\n対面",
+    "description": "2026年開講予定.英語プログラム(地球科学)の学生を優先する.英語プログラム以外の学生は講師の許可が必要.最大20名.\\n2026年度より3年おき開講。\\n英語で授業。\\n1/28-1/29\\n対面",
     "module": [
       [
-        "通年"
+        "秋C"
       ]
     ],
     "period": [
@@ -178604,7 +178548,7 @@
   "EG91223": {
     "class_id": "EG91223",
     "name": "Field Work in Geoenvironmental Science III",
-    "description": "Offered in 2026. This course is offered every 3 years. Permission by teachers.\\n2026年度より3年おき開講。\\n英語で授業。\\n2/7-2/10\\n対面",
+    "description": "Offered in 2026. This course is offered every 3 years. Permission by teachers.\\n2026年度より3年おき開講。\\n英語で授業。\\n1/18, 2/3, 2/7-2/10\\n対面",
     "module": [
       [
         "秋C"
@@ -205785,7 +205729,7 @@
   "VB10001": {
     "class_id": "VB10001",
     "name": "General Introduction to Global Issues",
-    "description": "英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
     "module": [
       [
         "秋A"
@@ -205811,7 +205755,7 @@
   "VB10011": {
     "class_id": "VB10011",
     "name": "Methodology for Global Issues",
-    "description": "英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
     "module": [
       [
         "秋AB"
@@ -205925,7 +205869,7 @@
   "VB20001": {
     "class_id": "VB20001",
     "name": "Literacy in Global Issues (Environment)",
-    "description": "英語で授業。\\n10/6-12/22\\n主専攻必修科目。\\n対面(オンライン併用型)\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n10/6-12/22\\n主専攻必修科目。\\n対面(オンライン併用型)\\ninterdepartmental course",
     "module": [
       [
         "秋AB"
@@ -205945,7 +205889,7 @@
   "VB20012": {
     "class_id": "VB20012",
     "name": "Seminars on Global Issues A-I",
-    "description": "英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
     "module": [
       [
         "春ABC"
@@ -206021,7 +205965,7 @@
   "VB30001": {
     "class_id": "VB30001",
     "name": "Literacy in Global Issues (Human)",
-    "description": "英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
     "module": [
       [
         "秋C"
@@ -206046,7 +205990,7 @@
   "VB30012": {
     "class_id": "VB30012",
     "name": "Seminars on Global Issues B-I",
-    "description": "英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
+    "description": "Number of non-BPGI students: up to 10\\n英語で授業。\\n主専攻必修科目。\\n対面\\ninterdepartmental course",
     "module": [
       [
         "秋ABC"

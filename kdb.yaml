@@ -1029,7 +1029,7 @@
 - class_id: 01LA001
   class_outline: 本講義では、法令・判例・文献のリサーチ方法およびリサーチに必要な基本的な知識を正確に身に付けることができるよう、各ツールを比較・評価しながら例題を混ぜて講義する。リサーチのほか、先行研究の引用作法についても解説する。
   credits: '1.0'
-  data_update_date: '2026-02-09 14:24:33'
+  data_update_date: '2026-11-30 17:35:49'
   english_name: Legal Research & Writing
   enrollment_application: ×
   enrollment_requirements: ''
@@ -1050,7 +1050,7 @@
   short_term_students_requirements: ''
   standard_course_year: 1・2
   subject_code: 01LA001
-  teaching_staff: 川田 琢之,栗原 克文,潮海 久雄,平山 賢太郎,山中 利晃,渡邊 絹子,岡本 裕樹,鈴木 繁元,小林 和子
+  teaching_staff: 法学学位プログラム(博士前期課程)各教員
 - class_id: 01LA005
   class_outline: ビジネスをはじめとした多様な社会現象から解決されるべき法的課題を発見・設定して、自らの視点で研究を遂行する基礎となる、法的専門知識と思考方法の基本及び研究作法を体得する。
   credits: '1.0'
@@ -2605,19 +2605,19 @@
 - class_id: 01LA309
   class_outline: 経済のグローバル化の中で重要性の高まっている国際租税制度について、近年の動向等を踏まえて論じる。具体的には、国内源泉所得、恒久的施設、外国子会社合算税制、移転価格税制、過少資本税制・過大支払利子税制、外国税額控除制度等を取り上げる。授業は講義形式とする。
   credits: '1.0'
-  data_update_date: '2026-10-31 14:00:31'
+  data_update_date: '2026-12-05 11:24:34'
   english_name: International Taxation I
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 秋BC
+  module: 春季休業中
   name: 国際課税法I
-  period: 月7,8
+  period: 土2,3
   remarks: '非常勤講師
 
     0ADL606と同一。
 
-    12/7,12/14,12/21,12/28,1/18'
+    2/20,2/27,3/6,3/13,3/20'
   requirement_subject_name: 国際課税法I
   room: ''
   short_term_students_application: ''
@@ -15567,7 +15567,7 @@
 - class_id: 02DBG77
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2024-12-13 14:26:43'
+  data_update_date: '2026-12-02 15:02:39'
   english_name: Seminar in Western Philosophy II(3)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -16264,7 +16264,7 @@
 - class_id: 02DBK77
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2024-12-11 14:45:37'
+  data_update_date: '2026-12-02 15:03:18'
   english_name: Seminar in Western Philosophy II(4)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -25757,17 +25757,21 @@
 - class_id: 02FA721
   class_outline: 原則として直近の西暦偶数年度の商事判例(前年度以前に商事法研究Iで取り上げた裁判例は対象外とする)について、参加者が報告し、参加者が討論を行う。原則として日曜日または休日に開催する予定である。授業は演習形式とする。
   credits: '1.0'
-  data_update_date: '2025-04-26 15:55:15'
+  data_update_date: '2026-12-05 17:39:43'
   english_name: Special seminar on Commercial Law II
   enrollment_application: ×
   enrollment_requirements: ''
   method: '2'
-  module: 通年
+  module: ''
   name: 商事法特別研究II
-  period: 応談
+  period: ''
   remarks: '西暦奇数年度開講。
 
     原則として日曜日の10:00-11:30。具体的な開講日は在学生向けサイトに掲載する。
+
+    西暦奇数年度開講。
+
+    0BDL719と同一。
 
     オンライン(同時双方向型)'
   requirement_subject_name: 商事法特別研究II
@@ -25775,7 +25779,26 @@
   short_term_students_application: ×
   short_term_students_requirements: ''
   standard_course_year: 1 - 3
-  subject_code: 02FA721
+  subject_code: 0BDL719
+  teaching_staff: ''
+- class_id: 02FA722
+  class_outline: ''
+  credits: '1.0'
+  data_update_date: '2026-12-05 12:22:53'
+  english_name: Special seminar on Commercial Law I
+  enrollment_application: ''
+  enrollment_requirements: ''
+  method: '1'
+  module: 通年
+  name: 商事法特別研究I
+  period: 応談
+  remarks: 0BDL720と同一。
+  requirement_subject_name: 商事法特別研究I
+  room: ''
+  short_term_students_application: ''
+  short_term_students_requirements: ''
+  standard_course_year: 1 - 3
+  subject_code: 0BDL720
   teaching_staff: 木村 真生子,山中 利晃
 - class_id: 02FA804
   class_outline: '雇用形態の変化、企業間競争の構造変化等の現象に伴って、企業に蓄積される営業秘密やノウハウといった情報資産の保護・管理と従業員の労務管理をいかにバランスさせるのかという問題は、経営・実務の上のみならず、法理論的にも極めて重要な課題であるといえる。本科目では、情報資産の保護・管理の側面として知的財産法の観点から、労務管理の側面として労働法の観点から、それぞれ検討を行って、履修者各自が考察の機会を得ることを目的とする。
@@ -28189,7 +28212,7 @@
 - class_id: 0A00106
   class_outline: 自然保護に関わるトピックについてオムニバス方式で講義を行う。主な内容は、「自然保護総論」、「生物多様性の保全」、「野生動物管理」、「島嶼生態系の保全」、「両生類・爬虫類の保全生態学」、「鳥類の保全生態学」、「自然保護法制度」、「ジオパークとエコパーク」、「自然保護と地域コミュニティー」などである。講義は、自然保護寄附講座サーティフィケートプログラムの担当教員が中心となって実施する。自然科学と社会科学の両面をとりいれた学際的な講義構成とする。
   credits: '1.0'
-  data_update_date: '2026-11-26 13:27:16'
+  data_update_date: '2026-12-02 16:54:35'
   english_name: Biodiversity and nature conservation
   enrollment_application: ×
   enrollment_requirements: ''
@@ -30539,7 +30562,7 @@
 - class_id: 0AA1101
   class_outline: 本講義では、法令・判例・文献のリサーチ方法およびリサーチに必要な基本的な知識を正確に身に付けることができるよう、各ツールを比較・評価しながら例題を混ぜて講義する。リサーチのほか、先行研究の引用作法についても解説する。
   credits: '1.0'
-  data_update_date: '2026-02-09 14:24:33'
+  data_update_date: '2026-11-30 17:35:49'
   english_name: Legal Research and Writing
   enrollment_application: ×
   enrollment_requirements: ''
@@ -30560,7 +30583,7 @@
   short_term_students_requirements: ''
   standard_course_year: 1・2
   subject_code: 01LA001
-  teaching_staff: 川田 琢之,栗原 克文,潮海 久雄,平山 賢太郎,山中 利晃,渡邊 絹子,岡本 裕樹,鈴木 繁元,小林 和子
+  teaching_staff: 法学学位プログラム(博士前期課程)各教員
 - class_id: 0AA1102
   class_outline: ビジネスをはじめとした多様な社会現象から解決されるべき法的課題を発見・設定して、自らの視点で研究を遂行する基礎となる、法的専門知識と思考方法の基本及び研究作法を体得する。
   credits: '1.0'
@@ -31863,7 +31886,7 @@
 - class_id: 0ABAA80
   class_outline: フランス古典主義時代の哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世フランス哲学の基本文献をフランス語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:01:04'
   english_name: Western Philosophy II(1)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31884,7 +31907,7 @@
 - class_id: 0ABAA81
   class_outline: フランス古典主義時代の哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世フランス哲学の基本文献をフランス語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:01:13'
   english_name: Western Philosophy II(1)B
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31905,7 +31928,7 @@
 - class_id: 0ABAA82
   class_outline: フランス古典主義時代の哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世フランス哲学の基本文献をフランス語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:31:30'
   english_name: Western Philosophy II(2)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31926,7 +31949,7 @@
 - class_id: 0ABAA83
   class_outline: フランス古典主義時代の哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世フランス哲学の基本文献をフランス語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:32:13'
   english_name: Western Philosophy II(2)B
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31947,7 +31970,7 @@
 - class_id: 0ABAA84
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2024-12-13 14:26:43'
+  data_update_date: '2026-12-02 15:02:39'
   english_name: Seminar in Western Philosophy II(1)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31970,7 +31993,7 @@
 - class_id: 0ABAA85
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:02:55'
   english_name: Seminar in Western Philosophy II(1)B
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -31991,7 +32014,7 @@
 - class_id: 0ABAA86
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2024-12-11 14:45:37'
+  data_update_date: '2026-12-02 15:03:18'
   english_name: Seminar in Western Philosophy II(2)A
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -32014,7 +32037,7 @@
 - class_id: 0ABAA87
   class_outline: 近世ヨーロッパの哲学書を読解するうえで必要となる1)語学力、2)哲学・哲学史にかかわる知識、3)読解を通じて考察したことを文章にする技法の習得を目指す。そのために、近世ヨーロッパ哲学の基本文献をラテン語原典で講読する。本授業は演習形式で進められるため、受講生は、事前の一次文献と二次文献の徹底した予習が求められ、かつ、授業中には積極的な発言が求められる。
   credits: '1.0'
-  data_update_date: '2025-12-15 14:00:00'
+  data_update_date: '2026-12-02 15:03:28'
   english_name: Seminar in Western Philosophy II(2)B
   enrollment_application: ''
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -42935,28 +42958,26 @@
     distributions, point estimation, standard errors, confidence intervals, and hypothesis
     testing and a simple  regression analysis.
   credits: '2.0'
-  data_update_date: '2026-11-25 09:34:05'
+  data_update_date: '2026-12-03 14:45:50'
   english_name: Statistics
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 秋C
+  module: 秋C春季休業中
   name: 統計科学
   period: 集中
   remarks: '英語。オンラインで開講。
 
     英語で授業。
 
-    1/12-1/15, 1/18-1/22, 1/25
-
-    オンライン(同時双方向型)'
+    1/18-1/19, 2/2, 2/4, 2/19, 2/26, 3/1, 3/3, 3/5'
   requirement_subject_name: 統計科学
   room: ''
   short_term_students_application: ×
   short_term_students_requirements: ''
   standard_course_year: '1'
   subject_code: 0ABC423
-  teaching_staff: Rajarshi Mitra
+  teaching_staff: デルガド ナーロ アウグスト リカルド
 - class_id: 0ABC500
   class_outline: 研究倫理を踏まえ、研究関心や着想を修士論文のテーマ設定に結び付け、かつ、自立的に研究プロセスを管理する能力及びリサーチデザイン能力の育成を図る。また、指導教員による指導を継続的に受け、修士論文作成を進める。
   credits: '3.0'
@@ -49942,19 +49963,19 @@
 - class_id: 0ADL606
   class_outline: 経済のグローバル化の中で重要性の高まっている国際租税制度について、近年の動向等を踏まえて論じる。具体的には、国内源泉所得、恒久的施設、外国子会社合算税制、移転価格税制、過少資本税制・過大支払利子税制、外国税額控除制度等を取り上げる。授業は講義形式とする。
   credits: '1.0'
-  data_update_date: '2026-10-31 14:00:31'
+  data_update_date: '2026-12-05 11:24:34'
   english_name: International Taxation I
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 秋BC
+  module: 春季休業中
   name: 国際課税法I
-  period: 月7,8
+  period: 土2,3
   remarks: '非常勤講師
 
     01LA309と同一。
 
-    12/7,12/14,12/21,12/28,1/18'
+    2/20,2/27,3/6,3/13,3/20'
   requirement_subject_name: 国際課税法I
   room: ''
   short_term_students_application: ×
@@ -59567,7 +59588,7 @@
 - class_id: 0AJCE01
   class_outline: 現代の生命科学は、生物学的知識にとどまらず、物理学や化学などの他の自然科学分野、さらには機械学習や深層学習などの情報科学分野ともつながり、学際的な先端分野として飛躍的な発展を遂げている。本講義では、物理学の基礎概念と生物機能の基礎知識を講義し、分子シミュレーション、第一原理計算などのコンピュータシミュレーションによる生体内分子や物質の構造・機能解析の方法とその応用について講義する。
   credits: '1.0'
-  data_update_date: '2026-11-27 10:32:57'
+  data_update_date: '2026-12-01 09:50:26'
   english_name: Theoretical Condensed Matter Physics I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -74017,7 +74038,9 @@
   module: 春季休業中
   name: 自律移動ロボット学
   period: 集中
-  remarks: オンライン(オンデマンド型)
+  remarks: '2/17,18,22,23,24
+
+    オンライン(オンデマンド型)'
   requirement_subject_name: 自律移動ロボット学
   room: ''
   short_term_students_application: ×
@@ -77487,7 +77510,7 @@
   class_outline: 分子細胞生物学の教科書を参照しながらオムニバス形式で講義を行う。分子細胞生物学の基礎的な知識に関して復習しながら、先端的な研究の実例も交えて生物学の幅広い知識を得る。Nature、Science、Current
     Biology、PNASなどで報告される最先端の研究成果に関して、専門分野以外の論文でも読みこなせるだけの素養を身に付ける。
   credits: '3.0'
-  data_update_date: '2026-01-30 15:26:14'
+  data_update_date: '2026-12-03 15:41:58'
   english_name: General Biology I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -77892,7 +77915,7 @@
 - class_id: 0ANA058
   class_outline: プロフェッショナル・サイエンスライターの直接の指導を受けながら、自然保護に関わる実務者・研究者への取材等を通して、文章構成力などを習得することを目的とする。取材先の選定から文章執筆に至るまでプロによる直接指導を受ける。
   credits: '1.0'
-  data_update_date: '2026-06-10 10:58:41'
+  data_update_date: '2026-12-04 13:20:00'
   english_name: Practical Science Writing Course
   enrollment_application: ×
   enrollment_requirements: ''
@@ -81879,15 +81902,15 @@
 - class_id: 0ANC021
   class_outline: 地球進化科学に関する国内外の最新の研究トピックを講義する。特に受講生は現在の各研究分野の動向と今後の方向性を理解することにより、自身の研究の将来計画や研究目標、社会への貢献方法などについて考察する。本講義により、知識と理解力および問題解決能力を向上させ、理論的な思考を養い、専門領域を超えた自らの研究能力の向上に役立てる。講師未定。なお、非常勤講師予算の都合により開講されないことがある。
   credits: '1.0'
-  data_update_date: '2026-11-12 11:38:47'
+  data_update_date: '2026-12-02 14:58:25'
   english_name: Special Lecture in Earth Evolution Sciences II
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 秋B
+  module: 秋C
   name: 地球進化科学特別講義II
   period: 集中
-  remarks: 12/21,12/22
+  remarks: 2/12-2/13
   requirement_subject_name: 地球進化科学特別講義II
   room: ''
   short_term_students_application: ×
@@ -82931,7 +82954,7 @@
 - class_id: 0ANC352
   class_outline: マイクロスケールおよびメソスケールの気象学の基礎理論を学ぶ。マイクロスケールの気象学では、大気境界層の基礎理論の理解を目指す。メソスケールの気象学では、土地利用もしくは地形が生み出す山岳波や局地風の基礎理論の理解を目指す。以上について、アクティブラーニングに基づき、講義・発表・議論を行い、深い理解を目指す。研究成果については、過去の重要な論文や最新の論文のレビューや、発表、議論を目指す。
   credits: '1.0'
-  data_update_date: '2026-01-23 09:13:26'
+  data_update_date: '2026-11-30 10:12:34'
   english_name: Methodology in Meteorology
   enrollment_application: ''
   enrollment_requirements: ''
@@ -82950,7 +82973,7 @@
 - class_id: 0ANC356
   class_outline: 大気科学の研究には、野外での気象観測や、気象データの解析、数値実験がある。本実験では、受講生の専門を考慮しながら、地形・植生・建物の視察、気象観測・観察、データ解析、プログラミング、数値実験等から選択して、その基礎を学ぶ。受講生の分野を考慮して施設見学を行うこともある。
   credits: '1.0'
-  data_update_date: '2026-01-05 10:30:11'
+  data_update_date: '2026-11-30 10:31:09'
   english_name: Field and Laboratory Work in Atmospheric Sciences I
   enrollment_application: ×
   enrollment_requirements: ''
@@ -82973,7 +82996,7 @@
 - class_id: 0ANC357
   class_outline: 大気科学の研究には、野外での気象観測や、気象データの解析、数値実験がある。本実験では、受講生の専門を考慮しながら、地形・植生・建物の視察、気象観測・観察、データ解析、プログラミング、数値実験等から選択して、研究での実践方法を学ぶ。受講生の分野を考慮して施設見学を行うこともある。
   credits: '1.0'
-  data_update_date: '2026-01-05 10:27:28'
+  data_update_date: '2026-11-30 10:32:09'
   english_name: Field and Laboratory Work in Atmospheric Sciences II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83040,7 +83063,7 @@
 - class_id: 0ANC361
   class_outline: リモートセンシング(RS)と地理情報システム(GIS)は、地球規模の環境観測や遠隔地における災害の監視をはじめ、多岐にわたる分野で応用されている。本講義では、このRSとGISの基本原理、空間データの取得と前処理、空間データの分析手法、空間モデリングの構築方法と、それらを地球環境のモニタリングおよびその変動要因の解明へ応用する方法、特に、衛星データによる湖沼の水質と湖沼の流域における環境変化を推定するためのアルゴリズム、などについて講義する。
   credits: '1.0'
-  data_update_date: '2026-01-14 10:04:31'
+  data_update_date: '2026-11-30 10:08:37'
   english_name: Methodology in Geographical Information Science I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -83061,7 +83084,7 @@
 - class_id: 0ANC362
   class_outline: 人文現象における空間データの見方、分析の仕方、研究方法を講義と演習を通じて学ぶ。データの可視化、集計単位の意味、空間分析の基礎を、ベクターデータ(点データ・線データ・面データ)およびラスターデータを用いて、地理情報システム(GIS)を利用しながら修得する。題材は都市・農村における社会経済現象、土地利用、それらに関する統計データないし個別データである。これらに関する研究手法と研究成果を表現する手法も学ぶ。
   credits: '1.0'
-  data_update_date: '2020-03-04 17:20:27'
+  data_update_date: '2026-11-30 11:48:47'
   english_name: Methodology in Geographical Information Science II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83080,7 +83103,7 @@
 - class_id: 0ANC363
   class_outline: 自然地理学分野における空間情報データの見方や研究や実社会での利用方法を講義・発表・議論を通じて学ぶ。題材については、受講生の専門分野を考慮した上で決定する。例えば、風、気温、土地利用、建物分布、天気図、統計解析、機械学習からいくつか選択する。題材によっては、野外での空間情報データ収集法も学ぶ。アクティブラーニングに基づく授業である。
   credits: '1.0'
-  data_update_date: '2026-01-14 10:02:05'
+  data_update_date: '2026-11-30 11:49:23'
   english_name: Methodology in Geographical Information Science III
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83101,7 +83124,7 @@
 - class_id: 0ANC366
   class_outline: 地理学的諸現象に関するデータを空間情報科学の利用によって取得・分析・解析する手法を学ぶ。自然環境的・人文現象的な空間データ(地図データ)ならびに属性データの取得および解析の方法を、屋外データ収集も取り入れた具体的なフィールドワークとデスクワークの組み合わせで修得する。そのための解説と実習を実施する。各自でデータを取得して地図化し、その解析をレポートに仕上げる過程によって、空間現象をデータ化して分析する方法を学ぶ。受講生の分野を考慮して施設見学も行うこともある。
   credits: '1.0'
-  data_update_date: '2025-12-17 17:48:04'
+  data_update_date: '2026-11-30 11:50:15'
   english_name: Field and Laboratory Work in Geographical Information Science I
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83120,7 +83143,7 @@
 - class_id: 0ANC367
   class_outline: 本実験では、おもに自然地理学分野の諸現象を対象として、空間情報科学を活用した実験方法を学び、実践し、その成果について分析・議論する。前半は、空間情報科学的に有用な野外実験の手法を学び、準備し、実践してデータを取得する。後半は、取得したデータに基づいて解析・分析・可視化を行うとともに、結果の解釈、実験手法・取得データの有用性、将来の実験・研究デザインへのフィードバック等について議論を行う。
   credits: '1.0'
-  data_update_date: '2026-01-14 09:59:39'
+  data_update_date: '2026-11-30 11:56:23'
   english_name: Field and Laboratory Work in Geographical Information Science II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83139,7 +83162,7 @@
 - class_id: 0ANC368
   class_outline: 空間情報科学に関する最近の研究動向を検討し、その中から特に重要と考えられる課題を取りあげて講義する。この授業では特に、衛星リモートセンシングを活用した地球環境科学の最近の研究動向を検討し、その中から特に重要と考えられる研究方法、課題、それらの成果、今後の展望について具体例をあげながら講義する。地球環境における様々な問題について、リモートセンシングを活用した最近の研究方法を理解することを目標とする。
   credits: '1.0'
-  data_update_date: '2025-10-20 16:17:01'
+  data_update_date: '2026-11-30 11:57:02'
   english_name: Special Lecture in Geographical Information Science I
   enrollment_application: ×
   enrollment_requirements: ''
@@ -83162,7 +83185,7 @@
 - class_id: 0ANC369
   class_outline: 空間情報科学に関する最近の研究動向を検討し、その中から特に重要と考えられる研究方法、課題、それらの成果、今後の展望について具体例をあげながら講義する。この授業では特に、地球環境における人文・社会現象にかかわる問題について、空間情報科学を活用した最近の研究方法を理解することを目標とする。情報収集、データの構造、空間分析の基礎、空間解析、空間統計、人間環境評価などをとりあげる。
   credits: '1.0'
-  data_update_date: '2022-12-28 10:57:32'
+  data_update_date: '2026-11-30 11:57:37'
   english_name: Special Lecture in Geographical Information Science II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -88347,7 +88370,7 @@
 - class_id: 0ATAD15
   class_outline: 国語教育の理論および実践について深める。読むこと、書くこと・話すこと・聞くこと、伝統的な言語文化、言語事項などの理論および実践を具体的な取り上げ、教室の調査研究・歴史的研究・他国との比較研究といった手法にもとづき考察する。理論や実践だけでなく、研究手法についても学ぶ。
   credits: '1.0'
-  data_update_date: '2026-11-27 11:28:12'
+  data_update_date: '2026-12-01 14:06:55'
   english_name: Advanced Lecture on Language Education
   enrollment_application: ×
   enrollment_requirements: ''
@@ -89409,7 +89432,7 @@
 - class_id: 0ATAE26
   class_outline: 交通地理学および教育地理学について講義する。交通地理学は、大きくは経済地理に含まれるが、研究内容によっては文化地理に含まれることもあり、極めて多様性のある研究分野である。交通地理学の研究系譜をおうことで地理学全体の研究動向もみえてくる。教育地理学については、教育現象を地理学的に見ることで、教育活動を通して地理学は何を追究する学問かが見えてくる。地理学と教育との関連性を追究し、地理が実用性のある学問であることを認識することができる。
   credits: '1.0'
-  data_update_date: '2025-01-15 11:12:12'
+  data_update_date: '2026-12-04 15:27:31'
   english_name: Advanced Lecture on Human Geography II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -89417,14 +89440,14 @@
   module: 秋ABC
   name: 人文地理学特講II
   period: 集中
-  remarks: ''
+  remarks: 2/27,2/28
   requirement_subject_name: 人文地理学特講II
   room: ''
   short_term_students_application: ×
   short_term_students_requirements: ''
   standard_course_year: 1・2
   subject_code: 0ATAE26
-  teaching_staff: 金 ?辰
+  teaching_staff: 金 ?辰,井田 仁康
 - class_id: 0ATAE27
   class_outline: 農業・食料の地理学を中心とする講義と討論を行う。具体的には、農業・食料を、自然条件としての気候、土壌及び地形の観点、経済条件としての需要と消費の観点、社会・政治としての農業の近代化と国家、市場と交通、人口・労働力・土地所有の観点からそれぞれ探究する。その上で、農業・食料における革新、農業・食料の文化的枠組み、農業・食料と環境について、深く協議することを主たる内容とする。このような追究を通して、現代の日本及び世界情勢の理解における地理学の方法の重要性について理解を深めることになる。
   credits: '1.0'
@@ -91114,7 +91137,7 @@
 - class_id: 0ATAG27
   class_outline: 現在展開されている理科教育学研究の最新の知見を把握し、それらについての理解を深めることを目標とする。具体的には、主に科学的知識・概念の獲得という部分に焦点を当て、そこに関係する諸側面として特に科学哲学、認識論、認知心理学研究を取り上げながら、各々について講義し、議論する。また、それらを踏まえた上で、現代理科教育論の基本的立場を再確認するとともに、今後の理科教育学研究における課題について総合的に検討する。
   credits: '1.0'
-  data_update_date: '2024-12-17 17:05:06'
+  data_update_date: '2026-12-01 11:01:35'
   english_name: Advanced Lecture on Science Education
   enrollment_application: ×
   enrollment_requirements: ''
@@ -91122,7 +91145,9 @@
   module: 秋C
   name: 理科教育学特講
   period: 集中
-  remarks: 詳細後日周知
+  remarks: '2027年2月6日(土)2-6限 7日(日)1-5限
+
+    2/6,2/7'
   requirement_subject_name: 理科教育学特講
   room: ''
   short_term_students_application: ×
@@ -93534,7 +93559,7 @@
 - class_id: 0ATB060
   class_outline: 社会科学における統計学の用い方の基礎を解説する。本講義は、「社会調査法」「データ解析法」履修のための基本要件である。
   credits: '2.0'
-  data_update_date: '2025-12-17 17:03:22'
+  data_update_date: '2026-11-30 16:22:14'
   english_name: Basic Seminar in Psychometrics
   enrollment_application: ''
   enrollment_requirements: ''
@@ -94231,7 +94256,7 @@
 - class_id: 0ATB131
   class_outline: ''
   credits: '2.0'
-  data_update_date: '2026-01-17 15:27:00'
+  data_update_date: '2026-11-30 16:20:38'
   english_name: Lecture on Clinical Psychology for Occupational Mental Health (Support
     Theory and Applications in Industry and Work Area Y)
   enrollment_application: ''
@@ -97197,7 +97222,7 @@
 - class_id: 0ATD301
   class_outline: 胎生期から成人期までの発達とそれを支える環境について概説する。また、乳幼児期から発達過程における心理臨床的な課題や、支援について論じる。特に、実験や観察等の映像も用いながら、具体的な行動のどこに発達的な特徴や支援の視点をみることができるのかを提示する。
   credits: '2.0'
-  data_update_date: '2025-01-14 19:16:47'
+  data_update_date: '2026-11-30 16:22:57'
   english_name: Lifespan Developmental Clinical Psychology I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -97291,7 +97316,7 @@
 - class_id: 0ATD306
   class_outline: ''
   credits: '2.0'
-  data_update_date: '2026-01-17 15:27:00'
+  data_update_date: '2026-11-30 16:20:38'
   english_name: Occupational Mental Health
   enrollment_application: ''
   enrollment_requirements: ''
@@ -97314,7 +97339,7 @@
 - class_id: 0ATD307
   class_outline: 組織とは、人間からなり人間のためにある。その中で人間同士の相互作用により生じてくる心理学的・行動学的特性について学び、組織の在り方、制度、組織間の連携および運営などについて企業組織をベースに概観する。さらに、それぞれの受講者が所属する組織について事例発表、およびケーススタディを通じ、組織心理学に関する実際的課題について議論する。
   credits: '2.0'
-  data_update_date: '2024-03-13 13:51:11'
+  data_update_date: '2026-11-30 16:25:14'
   english_name: Organizational Psychology
   enrollment_application: ''
   enrollment_requirements: ''
@@ -97356,7 +97381,7 @@
 - class_id: 0ATD309
   class_outline: 心理学における重要な構成概念である人格(パーソナリティ)について、その概念、理論を解説するとともに、人格査定)の方法(心理テスト)について学ぶ。さらに、人格の障害としてのパーソナリティ障害について、その疾病概念、診断基準、病態、治療等について解説するとともに、他の精神疾患などの関連について解説する.
   credits: '2.0'
-  data_update_date: '2025-12-15 13:58:24'
+  data_update_date: '2026-11-30 16:21:49'
   english_name: Personality Psychology
   enrollment_application: ×
   enrollment_requirements: ''
@@ -97467,7 +97492,7 @@
 - class_id: 0ATD315
   class_outline: 心理・看護・医療・教育・福祉・司法・矯正・産業(会社,官公庁含む)でのヒューマン・援助(支援)サービスで必要とされる援助スキル全般を学習する。
   credits: '2.0'
-  data_update_date: '2026-01-20 21:27:51'
+  data_update_date: '2026-11-30 16:19:39'
   english_name: Helping Skills
   enrollment_application: ×
   enrollment_requirements: ''
@@ -97559,7 +97584,7 @@
 - class_id: 0ATD321
   class_outline: 社会科学における統計学の用い方の基礎を解説する。本講義は、「社会調査法」「データ解析法」履修のための基本要件である。
   credits: '2.0'
-  data_update_date: '2025-12-17 17:03:22'
+  data_update_date: '2026-11-30 16:22:14'
   english_name: Psychological Statistics
   enrollment_application: ''
   enrollment_requirements: ''
@@ -97603,7 +97628,7 @@
 - class_id: 0ATD323
   class_outline: 研究に必要なデータ解析の具体的な手法について、統計解析ソフトを用いて実習する。本授業は、原則として「心理・教育統計法」「社会調査法」を受講済みであることを基本要件とする。
   credits: '2.0'
-  data_update_date: '2026-10-08 19:29:46'
+  data_update_date: '2026-11-30 16:23:44'
   english_name: Data Analysis Methods
   enrollment_application: ×
   enrollment_requirements: ''
@@ -97624,7 +97649,7 @@
 - class_id: 0ATD324
   class_outline: 事例研究法は質的研究方法論の一つであり,事例研究のアプローチや質的なデータを用い,あるリサーチ・クエスチョンに答えようとすることを目的とする。質的研究の対象は個人,事象,小集団,組織などであり,広範囲の学問領域,特に人間科学における実践的,臨床的領域で多く用いられている。本講座では心理学における質的研究や調査的面接法に関し演習を通して理解し,質的分析の一つである修正版グラウンデッド・セオリー・アプローチ(M-GTA)について理論と実際の適用例を紹介する。
   credits: '2.0'
-  data_update_date: '2026-03-26 17:54:44'
+  data_update_date: '2026-11-30 16:24:13'
   english_name: Case Study Methods
   enrollment_application: ×
   enrollment_requirements: ''
@@ -97693,7 +97718,7 @@
 - class_id: 0ATD331
   class_outline: 研究に必要なデータ解析の応用的な手法について、統計解析ソフト(SPSS,AMOS)を用いて実習する。本授業は、原則として「心理・教育統計法」「社会調査法」「データ解析法」を受講済みであることを基本要件とする。
   credits: '1.0'
-  data_update_date: '2026-10-08 19:19:34'
+  data_update_date: '2026-11-30 16:28:42'
   english_name: Advanced Data Analysis Methods
   enrollment_application: ×
   enrollment_requirements: ''
@@ -98876,7 +98901,7 @@
 - class_id: 0ATF202
   class_outline: 指定の教科書に沿って、システム神経科学領域の基礎的内容についての講義をオムニバス方式で行う。4回の講義が終了するごとに、その内容についての疑問点や、関連文献の学習などからなる、Midterm及びFinalのReview/Discussionを担当教員及びTFが主導して行い、システム神経科学の基礎知識の十分な習得を促す。
   credits: '2.0'
-  data_update_date: '2026-04-08 13:40:22'
+  data_update_date: '2026-12-04 13:21:28'
   english_name: Introduction to Neuroscience B
   enrollment_application: ''
   enrollment_requirements: ''
@@ -108545,7 +108570,7 @@
 
     スポーツ・ウエルネス・まちづくりに関する研究に、設定した各自の研究テーマに基づき、担当教員の指導のもとに、研究を実施し、資料・データの解析、プレゼンテーションの方法等について学ぶ。そして、学位論文中間発表会に終日参加すること、および、研究進捗状況や構想、データ収集および分析状況について発表を行う。'
   credits: '1.0'
-  data_update_date: '2026-08-03 04:16:34'
+  data_update_date: '2026-12-04 20:50:26'
   english_name: Research Design Methodology II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -108570,7 +108595,7 @@
 
     スポーツ・ウエルネス・まちづくりに関する研究に、設定した各自の研究テーマに基づき、担当教員の指導のもとに、研究を実施し、資料・データの解析、プレゼンテーションの方法等について学ぶ。そして、学位論文中間発表会に終日参加すること、および、研究進捗状況や構想、データ収集および分析状況について発表を行う。'
   credits: '1.0'
-  data_update_date: '2026-08-03 04:16:34'
+  data_update_date: '2026-12-04 20:50:53'
   english_name: Research Design Methodology III
   enrollment_application: ×
   enrollment_requirements: ''
@@ -108593,7 +108618,7 @@
 
     たシュミレーションを行い、具体的な解決計画のモデル提案を目指した特定課題研究報告・修士論文の作成を指導する。'
   credits: '2.0'
-  data_update_date: '2026-08-03 04:16:34'
+  data_update_date: '2026-12-04 20:51:22'
   english_name: Research Design Methodology IV
   enrollment_application: ×
   enrollment_requirements: ''
@@ -108616,7 +108641,7 @@
 
     たシュミレーションを行い、具体的な解決計画のモデル提案を目指した特定課題研究報告・修士論文の作成を指導する。'
   credits: '2.0'
-  data_update_date: '2026-08-03 04:16:34'
+  data_update_date: '2026-12-04 20:51:51'
   english_name: Research Design Methodology V
   enrollment_application: ×
   enrollment_requirements: ''
@@ -113752,17 +113777,17 @@
 - class_id: 0ATV302
   class_outline: 建築遺産や周辺環境、建築と人との関係性を測量、記録し、図面化する手法について実践を通じて学ぶ。また、それらの記録や各種表現を、建築遺産やその地域の保存や活用のために利用し、提案を関係者に共有し議論する一連の過程を経験する。それらの過程において、建築遺産の研究や修復、活用における幅広い課題を理解し、建築の構造や意匠、技法の特質、建築空間の利用方法等を調査・分析する能力を養う。多様な専門的知識や技術を横断的に連携し、取り組む必要のある建築遺産の保存と活用の体験を通じて、多様な関係者と協働し、建築遺産の保護と活用に寄与することができるようにする。
   credits: '3.0'
-  data_update_date: '2026-05-18 15:42:01'
+  data_update_date: '2026-11-30 16:57:30'
   english_name: Seminar on Architectural Heritage
   enrollment_application: ×
   enrollment_requirements: ''
   method: '2'
-  module: 夏季休業中
+  module: 秋B
   name: 建築遺産演習
   period: 集中
   remarks: '学外の建築遺産にて実施 。
 
-    9/21-9/30
+    12/10-12/21
 
     対面'
   requirement_subject_name: 建築遺産演習
@@ -124528,7 +124553,7 @@
 - class_id: 0BDL719
   class_outline: 原則として直近の西暦偶数年度の商事判例(前年度以前に商事法研究Iで取り上げた裁判例は対象外とする)について、参加者が報告し、参加者が討論を行う。原則として日曜日または休日に開催する予定である。授業は演習形式とする。
   credits: '1.0'
-  data_update_date: '2025-04-25 20:03:37'
+  data_update_date: '2026-12-05 17:39:43'
   english_name: Special seminar on Commercial Law II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -124542,6 +124567,8 @@
 
     西暦奇数年度開講。
 
+    02FA721と同一。
+
     オンライン(同時双方向型)'
   requirement_subject_name: 商事法特別研究II
   room: ''
@@ -124552,21 +124579,21 @@
   teaching_staff: ''
 - class_id: 0BDL720
   class_outline: ''
-  credits: '?'
-  data_update_date: '2026-04-17 18:25:05'
-  english_name: ''
+  credits: '1.0'
+  data_update_date: '2026-12-05 12:22:53'
+  english_name: Special seminar on Commercial Law I
   enrollment_application: ''
   enrollment_requirements: ''
   method: '1'
   module: 通年
   name: 商事法特別研究I
   period: 応談
-  remarks: ''
+  remarks: 02FA722と同一。
   requirement_subject_name: 商事法特別研究I
   room: ''
   short_term_students_application: ''
   short_term_students_requirements: ''
-  standard_course_year: '?'
+  standard_course_year: 1 - 3
   subject_code: 0BDL720
   teaching_staff: 木村 真生子,山中 利晃
 - class_id: 0BDL804
@@ -136870,7 +136897,7 @@
 - class_id: 0BNN002
   class_outline: 地球環境科学(特に人文地理学、地誌学、地形学、水文科学、大気科学、空間情報科学、環境動態解析学、水災害科学、海洋大気相互システムに関する分野)にかかわる研究テーマを各自が設定し、調査計画を立案・実行することによって、自立した研究者になるためのトレーニングを行う。研究計画の立案・遂行や、研究成果の取りまとめなど、それぞれの段階で助言・指導を行う。IIでは、研究の進捗状況を取りまとめ、進捗状況の把握とその評価を行い、その先の研究計画の評価を行い、必要に応じて見直しつつ、研究を進める。博士後期課程2年次に履修することが望ましい。
   credits: '2.0'
-  data_update_date: '2025-12-23 11:01:33'
+  data_update_date: '2026-11-30 12:00:46'
   english_name: Research Work in Field and Laboratory II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -139598,6 +139625,8 @@
   period: 集中
   remarks: '西暦偶数年度開講。
 
+    2/4-5
+
     対面
 
     オンライン(オンデマンド型または同時双方向型)により実施'
@@ -141937,7 +141966,7 @@
 - class_id: 0BTK001
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,国際保健学,健康危機管理学,保健医療政策学について論じるとともに研究法を解説する
   credits: '1.0'
-  data_update_date: '2026-01-22 09:24:54'
+  data_update_date: '2026-12-03 12:33:08'
   english_name: Special Lecture on Public Health I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -141962,7 +141991,7 @@
 - class_id: 0BTK002
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,健康社会学,運動・栄養学について論じるとともに研究法を解説する
   credits: '1.0'
-  data_update_date: '2026-01-19 11:52:35'
+  data_update_date: '2026-12-03 12:33:51'
   english_name: Special Lecture on Public Health II
   enrollment_application: ''
   enrollment_requirements: ''
@@ -141987,7 +142016,7 @@
 - class_id: 0BTK003
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,生活環境学,ヘルスサービスリサーチについて論じるとともに研究法について解説する
   credits: '1.0'
-  data_update_date: '2026-01-16 11:20:26'
+  data_update_date: '2026-12-03 12:35:25'
   english_name: Special Lecture on Public Health III
   enrollment_application: ''
   enrollment_requirements: ''
@@ -142012,7 +142041,7 @@
 - class_id: 0BTK004
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,疫学やヘルスサービスリサーチについて論じるとともに研究法について解説する
   credits: '1.0'
-  data_update_date: '2026-01-16 19:06:02'
+  data_update_date: '2026-12-03 13:10:33'
   english_name: Special Lecture on Public Health IV
   enrollment_application: ''
   enrollment_requirements: ''
@@ -142040,7 +142069,7 @@
 - class_id: 0BTK005
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,社会精神保健学,高齢者ケアリング学,共生教育学について論じるとともに研究法について解説する
   credits: '1.0'
-  data_update_date: '2026-01-15 12:37:51'
+  data_update_date: '2026-12-03 13:11:01'
   english_name: Special Lecture on Public Health V
   enrollment_application: ''
   enrollment_requirements: ''
@@ -142066,7 +142095,7 @@
 - class_id: 0BTK006
   class_outline: 公衆衛生学は学際的な領域であるため,健康問題の要因とその解決・支援方法,それに係る社会的制度等について,基本分野に加えてさまざまな関連分野から,基礎的知識と研究方法を習得する必要がある.そこで本科目では,公衆衛生の基本分野と関連分野から,臨床心理学,発達臨床心理学について論じるとともに研究法について解説する
   credits: '1.0'
-  data_update_date: '2026-01-15 14:35:13'
+  data_update_date: '2026-12-03 13:11:14'
   english_name: Special Lecture on Public Health VI
   enrollment_application: ''
   enrollment_requirements: ''
@@ -153744,7 +153773,7 @@
 
     1 グローバル化と地域の日本のあり方」、2「政治・政策」、3「安全保障・憲法」、4「経済・産業」、5「資源・エネルギー」、6「世界/アジア」(順不同)'
   credits: '1.0'
-  data_update_date: '2026-09-18 15:33:22'
+  data_update_date: '2026-11-30 17:56:23'
   english_name: 'Top Runners talk on Social Issues: A Turbulent World and the Transformation
     of Local Communities'
   enrollment_application: ×
@@ -164799,7 +164828,9 @@
   module: 秋C
   name: 合気道
   period: 集中
-  remarks: '対面
+  remarks: '2/7,11
+
+    対面
 
     男女別要素(接触)
 
@@ -164826,7 +164857,9 @@
   module: 秋C
   name: 合気道
   period: 集中
-  remarks: '対面
+  remarks: '2/7,11
+
+    対面
 
     男女別要素(接触)
 
@@ -165381,7 +165414,9 @@
   module: 秋C
   name: 合気道
   period: 集中
-  remarks: '対面
+  remarks: '2/7,11
+
+    対面
 
     男女別要素(接触)
 
@@ -178169,6 +178204,8 @@
   period: 集中
   remarks: '全学群対象。「基礎ロシア語A」及び「基礎ロシア語B」の履修者が望ましい。
 
+    1/25-1/27
+
     G科目
 
     オンライン(同時双方向型)'
@@ -184350,7 +184387,7 @@
 - class_id: '6104101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:11:38'
+  data_update_date: '2026-12-04 10:53:17'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184400,7 +184437,7 @@
 - class_id: '6107101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:14:07'
+  data_update_date: '2026-12-04 10:56:00'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184473,7 +184510,7 @@
 - class_id: '6112101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-01-19 13:40:12'
+  data_update_date: '2026-12-04 10:57:55'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184546,7 +184583,7 @@
 - class_id: '6117101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-01-19 13:43:31'
+  data_update_date: '2026-12-04 10:58:59'
   english_name: Information Literacy(Lectures)
   enrollment_application: △
   enrollment_requirements: ''
@@ -184592,7 +184629,7 @@
 - class_id: '6120101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-01-19 13:47:05'
+  data_update_date: '2026-12-04 10:59:56'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184759,7 +184796,7 @@
 - class_id: '6127101'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:29:48'
+  data_update_date: '2026-12-04 11:02:28'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184784,7 +184821,7 @@
 - class_id: '6127201'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:30:28'
+  data_update_date: '2026-12-04 11:05:14'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184807,7 +184844,7 @@
 - class_id: '6127301'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:30:48'
+  data_update_date: '2026-12-04 11:07:17'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184905,7 +184942,7 @@
 - class_id: '6127701'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:32:08'
+  data_update_date: '2026-12-04 11:08:58'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184930,7 +184967,7 @@
 - class_id: '6127801'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:32:26'
+  data_update_date: '2026-12-04 11:07:55'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -184953,7 +184990,7 @@
 - class_id: '6127901'
   class_outline: 情報の基本概念と社会におけるコンピュータとインターネットの位置づけを理解した上で,情報の表現と計算,コンピュータの原理と構成,ソフトウェアの原理,インターネットの仕組みなどについて学ぶ.併せて,インターネットを安全かつ有意義に活用するために必要な情報倫理,情報セキュリティ,知的財産権に関する知識を学ぶ.
   credits: '1.0'
-  data_update_date: '2026-10-20 13:32:45'
+  data_update_date: '2026-12-04 11:09:32'
   english_name: Information Literacy(Lectures)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185054,7 +185091,7 @@
 - class_id: '6401202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:12:14'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185075,7 +185112,7 @@
 - class_id: '6402102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:13:30'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185096,7 +185133,7 @@
 - class_id: '6402202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:16:14'
   english_name: Information Literacy (Exercises)
   enrollment_application: △
   enrollment_requirements: ''
@@ -185140,7 +185177,7 @@
 - class_id: '6404202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-02-03 09:36:51'
+  data_update_date: '2026-12-04 11:17:18'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185184,7 +185221,7 @@
 - class_id: '6406102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-03-13 14:52:45'
+  data_update_date: '2026-12-04 11:14:54'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185253,7 +185290,7 @@
 - class_id: '6409102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:18:23'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185276,7 +185313,7 @@
 - class_id: '6410102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:19:24'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185299,7 +185336,7 @@
 - class_id: '6410202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2025-12-19 13:49:35'
+  data_update_date: '2026-12-04 11:20:16'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185322,7 +185359,7 @@
 - class_id: '6411102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:21:16'
   english_name: Information Literacy (Exercises)
   enrollment_application: △
   enrollment_requirements: ''
@@ -185345,7 +185382,7 @@
 - class_id: '6412102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:23:39'
   english_name: Information Literacy (Exercises)
   enrollment_application: △
   enrollment_requirements: ''
@@ -185368,7 +185405,7 @@
 - class_id: '6413102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 14:35:18'
+  data_update_date: '2026-12-04 11:24:39'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185391,7 +185428,7 @@
 - class_id: '6414102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 11:25:54'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185412,7 +185449,7 @@
 - class_id: '6415102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2025-12-18 17:04:18'
+  data_update_date: '2026-12-04 14:45:47'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185435,7 +185472,7 @@
 - class_id: '6415202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:48:24'
   english_name: Information Literacy (Exercises)
   enrollment_application: △
   enrollment_requirements: ''
@@ -185523,7 +185560,7 @@
 - class_id: '6417202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:49:51'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185613,7 +185650,7 @@
 - class_id: '6420102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:50:45'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185636,7 +185673,7 @@
 - class_id: '6420202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:51:33'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185657,7 +185694,7 @@
 - class_id: '6420302'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 14:41:12'
+  data_update_date: '2026-12-04 14:52:53'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185701,7 +185738,7 @@
 - class_id: '6420502'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 14:42:26'
+  data_update_date: '2026-12-04 14:54:16'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185747,7 +185784,7 @@
 - class_id: '6421102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 14:43:22'
+  data_update_date: '2026-12-04 14:55:48'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185768,7 +185805,7 @@
 - class_id: '6421202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 14:53:13'
+  data_update_date: '2026-12-04 14:57:58'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -185921,7 +185958,7 @@
 - class_id: '6427102'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:58:47'
   english_name: Information Literacy (Exercises)
   enrollment_application: △
   enrollment_requirements: ''
@@ -185944,7 +185981,7 @@
 - class_id: '6427202'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 14:59:47'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186099,7 +186136,7 @@
 - class_id: '6427902'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:01:02'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186122,7 +186159,7 @@
 - class_id: '6427912'
   class_outline: コンピュータを利用した基礎的な情報利用技術を身につける.文書の作成,インターネットにおける情報表現と情報発信,プレゼンテーション作成を通じた情報表現と情報発信の手法を実践的に修得する.
   credits: '1.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:02:18'
   english_name: Information Literacy (Exercises)
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186234,7 +186271,7 @@
 - class_id: '6502102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:04:13'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186347,7 +186384,7 @@
 - class_id: '6506102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2025-12-19 09:18:53'
+  data_update_date: '2026-12-04 15:05:10'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186391,7 +186428,7 @@
 - class_id: '6508102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2025-12-19 09:20:11'
+  data_update_date: '2026-12-04 15:06:31'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186437,7 +186474,7 @@
 - class_id: '6510102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:07:36'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186481,7 +186518,7 @@
 - class_id: '6511102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:08:53'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186588,7 +186625,7 @@
 - class_id: '6515202'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 15:18:06'
+  data_update_date: '2026-12-04 15:10:26'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186768,7 +186805,7 @@
 - class_id: '6520102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2025-12-19 09:47:08'
+  data_update_date: '2026-12-04 15:11:23'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186791,7 +186828,7 @@
 - class_id: '6520202'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:16:21'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186812,7 +186849,7 @@
 - class_id: '6520302'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:17:10'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186919,7 +186956,7 @@
 - class_id: '6521202'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:18:02'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186963,7 +187000,7 @@
 - class_id: '6523102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-03-18 11:07:47'
+  data_update_date: '2026-12-04 15:19:21'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -186986,7 +187023,7 @@
 - class_id: '6523202'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2025-12-19 10:01:58'
+  data_update_date: '2026-12-04 15:28:24'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -187055,7 +187092,7 @@
 - class_id: '6526102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2025-12-19 10:04:25'
+  data_update_date: '2026-12-04 15:29:32'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -187076,7 +187113,7 @@
 - class_id: '6527102'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:30:44'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -187250,7 +187287,7 @@
 - class_id: '6527902'
   class_outline: データサイエンスの基礎的概念を理解し,コンピュータを利用した基礎的なデータ分析技術を学ぶ.データの収集,データの管理,データの可視化,データの分析を通じて,データの理解と活用の手法を実践的に修得する.先端的なデータサイエンスの事例に触れ,社会におけるデータの具体的な活用について理解する.
   credits: '2.0'
-  data_update_date: '2026-01-19 12:00:00'
+  data_update_date: '2026-12-04 15:31:30'
   english_name: Data Science
   enrollment_application: ×
   enrollment_requirements: ''
@@ -187366,132 +187403,6 @@
   standard_course_year: '1'
   subject_code: '6501102'
   teaching_staff: ヴァシラケ シモナ ミレラ
-- class_id: '8030306'
-  class_outline: 夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:06:11'
-  english_name: English Language Training and Intercultural Communication I-a
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 春C
-  name: 海外英語研修I-a
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修I-a
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 4
-  subject_code: '8030306'
-  teaching_staff: ''
-- class_id: '8030406'
-  class_outline: 夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:12:57'
-  english_name: English Language Training and Intercultural Communication I-b
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 夏季休業中
-  name: 海外英語研修I-b
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修I-b
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 4
-  subject_code: '8030406'
-  teaching_staff: ''
-- class_id: '8030506'
-  class_outline: 夏季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:14:18'
-  english_name: English Language Training and Intercultural Communication I-c
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 夏季休業中
-  name: 海外英語研修I-c
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修I-c
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 4
-  subject_code: '8030506'
-  teaching_staff: ''
-- class_id: '8030606'
-  class_outline: 春季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:15:20'
-  english_name: English Language Training and Intercultural Communication II-a
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 春季休業中
-  name: 海外英語研修II-a
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修II-a
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 3
-  subject_code: '8030606'
-  teaching_staff: ''
-- class_id: '8030706'
-  class_outline: 春季休業中の4週間を利用して英語圏の大学にて英語研修を行い、英語の4技能の強化をはかる。併せて、現地大学生や他国からの学生との交流、ホームステイ、地域ボランティアといったアクティビティを通じて、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:16:20'
-  english_name: English Language Training and Intercultural Communication II-b
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 春季休業中
-  name: 海外英語研修II-b
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修II-b
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 3
-  subject_code: '8030706'
-  teaching_staff: ''
-- class_id: '8030806'
-  class_outline: 春季休業の期間を利用して、英語圏の大学が実施する英語研修プログラムに参加し、英語の4技能の強化をはかる。あわせて、現地学生との交流やアクティビティを通して、英語を実践的に活用しながら、異文化・社会に対する理解を深める。
-  credits: '3.0'
-  data_update_date: '2025-10-07 16:17:17'
-  english_name: English Language Training and Intercultural Communication II-c
-  enrollment_application: ×
-  enrollment_requirements: ''
-  method: '6'
-  module: 春季休業中
-  name: 海外英語研修II-c
-  period: 集中
-  remarks: '授業形態は未定
-
-    2025/10/3 開講中止決定'
-  requirement_subject_name: 海外英語研修II-c
-  room: ''
-  short_term_students_application: ×
-  short_term_students_requirements: ''
-  standard_course_year: 1 - 3
-  subject_code: '8030806'
-  teaching_staff: ''
 - class_id: '8042104'
   class_outline: '海外の大学・企業等において、自らの企画により交流・研修活動等を行い、大学では得られない経験と自らの能力・適性を客観的に判断する機会を得る。
 
@@ -187518,15 +187429,17 @@
 - class_id: '8049911'
   class_outline: 日本の歴史について、重要なトピックを取り上げ、学修する。
   credits: '1.0'
-  data_update_date: '2025-12-22 11:16:31'
+  data_update_date: '2026-12-02 15:21:04'
   english_name: Japanese History
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 春季休業中
+  module: 秋C
   name: 日本の歴史
   period: 集中
   remarks: '(人文・文化学群開設)履修は, 留学生および外国滞在期間5年以上の帰国生徒に限る。令和元年度以前に1B26511の単位を既に修得している学生は履修不可。【受講制限数40名】
+
+    2/6,2/7,2/13
 
     オンライン(同時双方向型)
 
@@ -187537,7 +187450,7 @@
   short_term_students_requirements: ''
   standard_course_year: 1・2
   subject_code: '8049911'
-  teaching_staff: 今井 勇
+  teaching_staff: 長尾 宗典,二ノ宮 幹太
 - class_id: '8049921'
   class_outline: 歴史地理学の視点から、近世~近現代の日本におけるさまざまなマチ(都市)・ムラ(村落)の景観と生活およびその変容について検討する。
   credits: '1.0'
@@ -188570,9 +188483,9 @@
   subject_code: '8320504'
   teaching_staff: 藤代 亮,五十嵐 浩也
 - class_id: '8331303'
-  class_outline: 春学期ないし夏季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人大学院生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。
+  class_outline: 春学期ないし夏季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人学生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。
   credits: '1.0'
-  data_update_date: '2026-10-20 15:57:28'
+  data_update_date: '2026-12-02 15:42:18'
   english_name: Problem solving through multicultural co-learning (in Japan) I-A
   enrollment_application: ×
   enrollment_requirements: ''
@@ -188589,9 +188502,9 @@
   subject_code: '8331303'
   teaching_staff: 福嶋 美佐子,MENA Aaron,LIU Soraya
 - class_id: '8331353'
-  class_outline: 秋学期ないし春季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人大学院生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。
+  class_outline: 秋学期ないし春季休業期間に国内を共修の場とし、本学ないし海外協定校の外国人学生と本学の日本人学生、国内企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。
   credits: '1.0'
-  data_update_date: '2026-11-10 11:27:42'
+  data_update_date: '2026-12-02 15:42:42'
   english_name: Problem solving through multicultural co-learning (in Japan) I-B
   enrollment_application: ×
   enrollment_requirements: ''
@@ -188629,7 +188542,7 @@
 - class_id: '8331453'
   class_outline: 秋学期ないし春季休業期間に海外協定校等を共修の場とし、本学の日本人学生と現地学生、海外企業等が参加し、地球規模課題などの解決を図るための多文化共修を行う。これにより、グローバルな環境下で文化や専門分野の相違を超えて多彩なステークホルダーと協働し、課題の発見・分析・解決に挑むスキルとマインドセットを習得する。
   credits: '1.0'
-  data_update_date: '2026-11-24 10:50:02'
+  data_update_date: '2026-11-30 16:40:21'
   english_name: Problem solving through multicultural co-learning (overseas) I-B
   enrollment_application: ×
   enrollment_requirements: ''
@@ -188645,7 +188558,7 @@
   standard_course_year: 1 - 4
   subject_code: '8331453'
   teaching_staff: 福嶋 美佐子,朝倉 雅史,田中 怜,松原 康介,森尾 貴広,MENA Aaron,LIU Soraya,入江 賢児,石賀 康博,田
-    暁潔
+    暁潔,榎本 靖士
 - class_id: '8333204'
   class_outline: 日本語の歴史、方言などの様々なジャンルや目的の日本語に触れ、日本語に対する知識を深める。現代日本社会の特徴、魅力、課題を、日本語を通じて、日本人学生には外国語力としての発信力と多文化理解、留学生には日本理解を通じての母文化の理解を深めることで、アカデミックな国際交流を深化させる。
   credits: '1.0'
@@ -192613,7 +192526,7 @@
 - class_id: '9801441'
   class_outline: いじめや不登校等、児童生徒の諸課題は、厳しい状況にあります。複雑多様化する児童生徒への課題に適切に対応することは重要ですが、課題対応にとどまらない発達支持的生徒指導の重要性が高まっています。学力や社会性、情緒、進学や就業への準備といった児童生徒の総合的な発達を促すには、望ましい学校風土の構築が要になります。このような学校風土の構築を目指す発達支持的生徒指導は、学校教育の基盤とされています。本授業では、2022年に改訂された『生徒指導提要』を参照しながら、重層的支援構造の理論をはじめ、発達支持的生徒指導や課題予防的生徒指導、困難課題対応的生徒指導の具体的な取組みや方法、校内の組織体制、さらには外部との連携・協働について、考えていきます。
   credits: '1.0'
-  data_update_date: '2025-10-08 04:44:57'
+  data_update_date: '2026-11-30 10:43:25'
   english_name: Student Guidance
   enrollment_application: △
   enrollment_requirements: ''
@@ -192621,7 +192534,9 @@
   module: 秋C
   name: 生徒指導
   period: 集中
-  remarks: '対面
+  remarks: '2/13,14
+
+    対面
 
     1-5限'
   requirement_subject_name: 生徒指導・教育相談I
@@ -204672,7 +204587,7 @@
 - class_id: AC50B01
   class_outline: 16世紀から20世紀までのイギリス文学を生み出した歴史的動因や社会的背景との関連を考察しながら、通時的に講義する。同時に、主要作品のエッセンスを、講読と議論を通して学ばせる。
   credits: '1.0'
-  data_update_date: '2026-11-26 16:40:34'
+  data_update_date: '2026-12-03 13:35:49'
   english_name: Introduction to Anglo-American Literature I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -204691,7 +204606,7 @@
 - class_id: AC50B11
   class_outline: アメリカにおける戦争小説・戦争映画の歴史を概観し、戦争物語を人種・ジェンダーといった切り口で分析する方法論を学ぶ。
   credits: '1.0'
-  data_update_date: '2026-08-14 15:33:00'
+  data_update_date: '2026-12-03 13:38:48'
   english_name: Introduction to Anglo-American Literature II
   enrollment_application: ''
   enrollment_requirements: ''
@@ -204710,7 +204625,7 @@
 - class_id: AC50B21
   class_outline: 植民地時代からハーレム・ルネッサンスまでのアフリカ系アメリカ文学史を、テーマやジャンルの変遷に注目しながらその潮流を学ぶ。またディスカッションを通じて、批判的読み・考察力をつける。
   credits: '1.0'
-  data_update_date: '2025-12-17 12:23:28'
+  data_update_date: '2026-12-03 13:39:14'
   english_name: Introduction to Anglo-American Literature III
   enrollment_application: ''
   enrollment_requirements: ''
@@ -204945,7 +204860,7 @@
 - class_id: AC50G31
   class_outline: 本講義は、比較メディア史的及び歴史社会学的観点から現代メディア社会の成立を概観し、現代メディア社会に対する批判的視座をもつことを目的とする。現代社会におけるメディア環境の成立過程や構造を理解することで、現代メディア社会の可能性と限界について考察する。
   credits: '1.0'
-  data_update_date: '2024-12-24 12:40:06'
+  data_update_date: '2026-11-29 18:24:56'
   english_name: Introductory Study in Communication and Culture
   enrollment_application: ''
   enrollment_requirements: ''
@@ -205031,7 +204946,7 @@
 - class_id: AC51562
   class_outline: 【日本文学,中国文学コース専門導入基礎演習】日本文学・中国文学のそれぞれの研究の基礎を、資料等に触れつつ学ぶ。
   credits: '1.0'
-  data_update_date: '2025-08-20 17:26:49'
+  data_update_date: '2026-12-02 14:58:48'
   english_name: Introductory Seminar in Japanese and Asian Studies I
   enrollment_application: ×
   enrollment_requirements: ''
@@ -205492,7 +205407,7 @@
   class_outline: This course focuses on developing students' ability to read, analyse,
     and evaluate academic publications in English.
   credits: '1.0'
-  data_update_date: '2026-08-16 17:39:26'
+  data_update_date: '2026-12-04 12:44:10'
   english_name: English for Specific Purposes II-1
   enrollment_application: ×
   enrollment_requirements: ''
@@ -205515,7 +205430,7 @@
 - class_id: AC53132
   class_outline: This course focuses on developing students' English academic writing.
   credits: '1.0'
-  data_update_date: '2026-09-29 17:18:03'
+  data_update_date: '2026-12-04 12:42:51'
   english_name: English for Specific Purposes II-2
   enrollment_application: ×
   enrollment_requirements: ''
@@ -205561,7 +205476,7 @@
   class_outline: This course focuses on further developing students’ presentation
     skills and introducing them to strategies for interviews and debates.
   credits: '1.0'
-  data_update_date: '2026-09-29 17:41:54'
+  data_update_date: '2026-12-04 12:41:25'
   english_name: English for Specific Purposes II-4
   enrollment_application: ×
   enrollment_requirements: ''
@@ -205668,7 +205583,7 @@
 - class_id: AC54422
   class_outline: 初級の知識の上に立って、中国語能力の向上を目指す。特定のテーマについて、中国語により話し、書く練習を行う。
   credits: '1.0'
-  data_update_date: '2026-04-06 11:53:27'
+  data_update_date: '2026-12-02 16:50:32'
   english_name: Chinese for Specialized Subjects
   enrollment_application: ×
   enrollment_requirements: ''
@@ -207339,7 +207254,7 @@
 - class_id: AC60K11
   class_outline: 中国の宗教問題、宗教史にかかわるテーマを事例に則して検討する。
   credits: '1.0'
-  data_update_date: '2025-12-17 12:17:01'
+  data_update_date: '2026-12-02 15:01:36'
   english_name: Asian Peoples and Cultures II
   enrollment_application: ''
   enrollment_requirements: ''
@@ -207646,7 +207561,7 @@
 - class_id: AC60N01
   class_outline: 内外における様々な研究成果の紹介を通して,日本・アジア領域におけるトピックスについて講義する。なお授業内容の詳細については、シラバスを参照すること。
   credits: '1.0'
-  data_update_date: '2025-08-19 22:17:08'
+  data_update_date: '2026-12-02 15:02:35'
   english_name: 'Japanese and Asian Studies: Special Topics I'
   enrollment_application: ×
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -207669,7 +207584,7 @@
 - class_id: AC60N11
   class_outline: 内外における様々な研究成果の紹介を通して,日本・アジア領域におけるトピックスについて講義する。なお授業内容の詳細については、シラバスを参照すること。
   credits: '1.0'
-  data_update_date: '2025-08-19 22:18:03'
+  data_update_date: '2026-12-02 15:02:50'
   english_name: 'Japanese and Asian Studies: Special Topics II'
   enrollment_application: ×
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -207839,7 +207754,7 @@
 - class_id: AC61A31
   class_outline: This seminar pays exclusive attention to Virginia Woolf’s Mrs Dalloway.
   credits: '1.0'
-  data_update_date: '2025-10-21 15:52:00'
+  data_update_date: '2026-12-04 12:32:40'
   english_name: Anglo-American Studies IV
   enrollment_application: ''
   enrollment_requirements: ''
@@ -207907,7 +207822,7 @@
 - class_id: AC61B01
   class_outline: 現代イギリス文化の形成に大きな影響を与えている、ブリテン・イングランド・連合王国(UK)の歴史について、著名な建築構造物を通して考察する。ヨーロッパ史の知識は必須である。
   credits: '1.0'
-  data_update_date: '2025-12-17 12:23:28'
+  data_update_date: '2026-12-02 15:03:44'
   english_name: 'Studies in English Culture: Special Topic I'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -207932,7 +207847,7 @@
 - class_id: AC61B11
   class_outline: 19世紀イギリス社会における女性の教育、労働などについての議論を考察する。
   credits: '1.0'
-  data_update_date: '2025-10-21 15:51:21'
+  data_update_date: '2026-12-02 15:04:01'
   english_name: 'Studies in English Culture: Special Topic II'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -207957,7 +207872,7 @@
 - class_id: AC61B21
   class_outline: アメリカの女性文化 ロマンティックな友情とレズビアニズムの潮流、フェミニズムとの交差について考察する。
   credits: '1.0'
-  data_update_date: '2025-12-17 12:23:28'
+  data_update_date: '2026-12-02 15:04:15'
   english_name: 'Studies in American Culture: Special Topic I'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -207982,7 +207897,7 @@
 - class_id: AC61B41
   class_outline: カナダを代表する女性作家 L.M.Montgomeryの作品とその背景となった社会・文化状況について学び、カナダ文化に関する理解を深める。
   credits: '1.0'
-  data_update_date: '2025-10-21 15:54:19'
+  data_update_date: '2026-12-02 15:04:32'
   english_name: 'Canadian Studies: Special Topic I'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -208007,7 +207922,7 @@
     non-mainstream and non-commercial productions. Our goal is to develop a fuller
     understanding of Canadian society and culture by looking at its artistic productions.
   credits: '1.0'
-  data_update_date: '2025-10-21 15:54:40'
+  data_update_date: '2026-12-04 12:34:20'
   english_name: 'Canadian Studies: Special Topic II'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -208089,7 +208004,7 @@
     learn to adapt different interpretative strategies to comment on their significance
     and explain their understanding through writing a brief reaction paper.
   credits: '1.0'
-  data_update_date: '2026-01-19 15:04:35'
+  data_update_date: '2026-12-04 12:48:19'
   english_name: Seminar in Anglo-American Studies III
   enrollment_application: ''
   enrollment_requirements: ''
@@ -210297,7 +210212,7 @@
 - class_id: AC63C12
   class_outline: 「ジェンダー」をテーマに文学作品の分析・考察を行い、英語での発表、議論も経験する。
   credits: '1.0'
-  data_update_date: '2025-12-18 19:14:44'
+  data_update_date: '2026-12-02 15:08:14'
   english_name: Seminar in Comparative Literature II
   enrollment_application: ''
   enrollment_requirements: ''
@@ -211115,7 +211030,7 @@
 - class_id: AC64A21
   class_outline: '[表象文化論]:現代文化や現代社会における表象に関わる問題について文献講読を通して考察する。'
   credits: '1.0'
-  data_update_date: '2026-09-10 17:43:12'
+  data_update_date: '2026-12-02 15:10:09'
   english_name: Advanced Studies in Culture III
   enrollment_application: ×
   enrollment_requirements: ''
@@ -211226,7 +211141,7 @@
 - class_id: AC64A71
   class_outline: 近代から現代にかけてのヨーロッパ(特にドイツ)のさまざまな文化事象や文化理論について考察する。
   credits: '1.0'
-  data_update_date: '2025-09-18 20:44:46'
+  data_update_date: '2026-12-02 15:09:41'
   english_name: Advanced Studies in Culture IX
   enrollment_application: ''
   enrollment_requirements: ''
@@ -211603,7 +211518,7 @@
 - class_id: AC64E21
   class_outline: 本講義は、メディア史という観点から広告文化のありようと社会的背景について理解する。
   credits: '1.0'
-  data_update_date: '2026-11-24 16:30:38'
+  data_update_date: '2026-11-29 18:25:35'
   english_name: Culture and Media in Consumer Society
   enrollment_application: ''
   enrollment_requirements: ''
@@ -211850,7 +211765,7 @@
 - class_id: AC64F62
   class_outline: メディア論・情報社会論・メディア史に関する先端的文献を輪読し、討論する。演習であるので、主体的な参加が求められる。
   credits: '1.0'
-  data_update_date: '2026-11-24 16:34:01'
+  data_update_date: '2026-11-29 18:26:31'
   english_name: Seminar in Communications and Society 3
   enrollment_application: ''
   enrollment_requirements: ''
@@ -212874,6 +212789,31 @@
   standard_course_year: 1 - 4
   subject_code: AC66043
   teaching_staff: 平野 貴大
+- class_id: AC66053
+  class_outline: ジョージア・イリア国立大学と本学の共修による、ジョージアと日本の多文化共修活動。本学学生をジョージア(トビリシ、クタイシ、バトゥミ)に派遣し、多文化共修活動を行う。
+  credits: '3.0'
+  data_update_date: '2026-12-02 15:36:46'
+  english_name: International Pracicum in Comparative Culture VI
+  enrollment_application: ×
+  enrollment_requirements: ''
+  method: '3'
+  module: 秋C春季休業中
+  name: 比較文化国際研修VI
+  period: 集中
+  remarks: '英語、日本語、ジョージア語で授業。希望者多数の場合は人数制限を行う。比較文化学類生を優先する。
+
+    英語で授業。
+
+    1/14,1/28,2/11-13,2/15-17,2/22
+
+    対面'
+  requirement_subject_name: 比較文化国際研修VI
+  room: ''
+  short_term_students_application: ×
+  short_term_students_requirements: ''
+  standard_course_year: 1 - 4
+  subject_code: AC66053
+  teaching_staff: 五月女 颯
 - class_id: AC66102
   class_outline: インドネシア、ガジャマダ大学の教員による英語授業。インドネシアの宗教と文化に関する歴史と政治を取り上げ、特に現在の状況に目を向ける。日々の生活を通して、多様な伝統をいかに維持し、改革し、再構成しようとしているのかを、その多様な表現を通して検討する。最初に歴史的背景を紹介し、現代の宗教的衝突と政治、宗教と文化の関係を取り上げる。特に、先住民族の宗教、女性と宗教、環境問題などにも目を向ける。
   credits: '1.0'
@@ -213233,7 +213173,7 @@
 - class_id: AC67002
   class_outline: 日本・アジア領域に所属して卒業論文を執筆するために、各自の問題意識を深めるとともに、研究の対象・方法を考える。履修にあたっては各コース世話人教員の指示に従うこと。
   credits: '1.0'
-  data_update_date: '2026-08-03 04:16:35'
+  data_update_date: '2026-12-02 15:18:55'
   english_name: 'Seminar in Planning a Graduation Thesis: Japanese and Asian Studies
     I'
   enrollment_application: ×
@@ -213255,7 +213195,7 @@
 - class_id: AC67012
   class_outline: 日本・アジア領域に所属して卒業論文を執筆するために、各自の問題意識を深めるとともに、論文執筆の具体的な計画を考える。履修にあたっては各コース世話人教員の指示に従うこと。
   credits: '1.0'
-  data_update_date: '2026-08-03 04:16:35'
+  data_update_date: '2026-12-02 15:19:10'
   english_name: 'Seminar in Planning a Graduation Thesis: Japanese and Asian Studies
     II'
   enrollment_application: ×
@@ -213277,7 +213217,7 @@
 - class_id: AC67022
   class_outline: 英米・ヨーロッパ領域に所属して卒業論文を執筆するために、各自の問題意識を深めるとともに、研究の対象・方法を考える。履修にあたっては領域・コース世話人教員の指示に従うこと。
   credits: '1.0'
-  data_update_date: '2026-04-27 09:45:44'
+  data_update_date: '2026-12-02 15:19:32'
   english_name: 'Seminar in Planning a Graduation Thesis: Anglo-American and European
     Atudies I'
   enrollment_application: ×
@@ -213300,7 +213240,7 @@
 - class_id: AC67032
   class_outline: 英米・ヨーロッパ領域に所属して卒業論文を執筆するために、各自の問題意識を深めるとともに、論文執筆の具体的な計画を考える。履修にあたっては領域・コース世話人教員の指示に従うこと。
   credits: '1.0'
-  data_update_date: '2026-04-27 09:46:16'
+  data_update_date: '2026-12-02 15:19:57'
   english_name: 'Seminar in Planning a Graduation Thesis: Anglo-American and European
     Atudies II'
   enrollment_application: ×
@@ -217039,6 +216979,27 @@
   standard_course_year: 2 - 4
   subject_code: BB11211
   teaching_staff: 目黒 茜
+- class_id: BB11231
+  class_outline: 本授業は、人間と自然・環境との相互作用について社会学的な研究を紹介するとともに、里山をめぐる具体的な事例から、近現代社会において環境問題や地域社会のあり方がどのように問われてきたのかを検討していく。
+  credits: '1.0'
+  data_update_date: '2026-12-04 15:22:29'
+  english_name: Envionmental Sociology
+  enrollment_application: ×
+  enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
+  method: '1'
+  module: 秋C
+  name: 環境社会学
+  period: 集中
+  remarks: '2/3-2/5
+
+    対面'
+  requirement_subject_name: 環境社会学
+  room: ''
+  short_term_students_application: △
+  short_term_students_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
+  standard_course_year: 2 - 4
+  subject_code: BB11231
+  teaching_staff: 富井 久義,目黒 茜
 - class_id: BB11251
   class_outline: 〈狂気の歴史〉の再考をテーマに、西欧近代社会における狂気を巡る言説の歴史を、狂気と非理性との関係、精神異常の形象と精神病院の誕生、狂気と人間の真実とが形作る人間学的円環、異常者/犯罪者を取り巻く諸言説の闘争、精神医学の知と権力などの主題を再検討しつつ考察する。
   credits: '2.0'
@@ -217078,27 +217039,6 @@
   short_term_students_requirements: ''
   standard_course_year: 2 - 4
   subject_code: BB11291
-  teaching_staff: ''
-- class_id: BB11331
-  class_outline: 本授業は、人間と自然・環境との相互作用について社会学的な研究を紹介するとともに、里山をめぐる具体的な事例から、近現代社会において環境問題や地域社会のあり方がどのように問われてきたのかを検討していく。
-  credits: '2.0'
-  data_update_date: '2026-11-18 18:46:26'
-  english_name: Environmental Sociology
-  enrollment_application: ×
-  enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
-  method: '1'
-  module: 秋C
-  name: 環境社会学
-  period: 集中
-  remarks: '2/3-2/5
-
-    対面'
-  requirement_subject_name: 環境社会学
-  room: ''
-  short_term_students_application: △
-  short_term_students_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
-  standard_course_year: 2 - 4
-  subject_code: BB11331
   teaching_staff: ''
 - class_id: BB11361
   class_outline: 近現代社会を対象とする社会学の研究において、歴史を検討することは重要なアプローチのひとつとなってきた。本講義では、近現代日本におけるセクシュアリティの歴史に着目し、歴史社会学的な研究がどのように展開されてきたかを検討するとともに、具体的な事例から様々な現代社会における課題とのつながりを考察する。
@@ -217239,7 +217179,7 @@
 - class_id: BB11531
   class_outline: 土地資源を主な生産・生活手段としてきた農山村社会は,戦後の経済成長にともなって大きな変動をとげている。この講義では,農山村社会の構造的な特徴と変動過程について理論的・実証的に考察し,現代日本社会および地域社会に内在する農山村的特質と,農山村社会の再構築について論じる。
   credits: '2.0'
-  data_update_date: '2026-10-13 13:26:33'
+  data_update_date: '2026-12-02 17:13:56'
   english_name: Rural Sociology
   enrollment_application: △
   enrollment_requirements: ''
@@ -217413,7 +217353,7 @@
 - class_id: BB11691
   class_outline: 本講義は、比較メディア史的及び歴史社会学的観点から現代メディア社会の成立を概観し、現代メディア社会に対する批判的視座をもつことを目的とする。現代社会におけるメディア環境の成立過程や構造を理解することで、現代メディア社会の可能性と限界について考察する。
   credits: '1.0'
-  data_update_date: '2024-12-24 12:40:06'
+  data_update_date: '2026-11-29 18:24:56'
   english_name: Introductory Study in Communication and Culture
   enrollment_application: ''
   enrollment_requirements: ''
@@ -220333,15 +220273,17 @@
 
     これらの学習を通じて、政治学の研究を批判的に読み解き、その妥当性や限界を検討する力を養うとともに、将来的に自ら問いを立て、主体的に研究に取り組むための基礎を身につける。'
   credits: '2.0'
-  data_update_date: '2026-11-19 17:07:19'
+  data_update_date: '2026-12-01 09:34:19'
   english_name: Special Lecture on Political Science II
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 秋BC
+  module: '秋BC
+
+    春季休業中'
   name: 政治学特講II
   period: 集中
-  remarks: '12/2,12/9,12/16,1/6,1/20,1/27,2/3,2/10
+  remarks: '12/16,1/6,1/20,1/27,2/3,2/10,2/17,2/22
 
     対面'
   requirement_subject_name: 政治学特講II
@@ -220697,7 +220639,7 @@
   class_outline: 本授業では,有権者の政治意識や政治行動について学ぶ。世論,政治知識,党派性,イデオロギーなどをキーワードに,人びとの意識や行動と政治との関係を多角的に捉える。
     各回では,主要な概念を講義形式で解説するとともに,国内外の実証研究や具体的な事例を紹介する。また,政治心理学の視点も適宜取り入れながら,政治的な判断や行動の背景にある心理的要因についても理解を深める。
   credits: '2.0'
-  data_update_date: '2026-11-12 13:52:42'
+  data_update_date: '2026-12-04 09:02:15'
   english_name: Political Behavior
   enrollment_application: △
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -220876,15 +220818,17 @@
 - class_id: BB410A1
   class_outline: 金融の実像、金融・貨幣の将来、そして経済学とゲーム理論の視点に基づいた文理融合型の金融リテラシーを、バランスよく身につける.
   credits: '1.0'
-  data_update_date: '2026-10-16 12:09:51'
+  data_update_date: '2026-11-30 16:20:52'
   english_name: Introduction to Modern Finance
   enrollment_application: ''
   enrollment_requirements: ''
   method: '1'
-  module: 秋C
+  module: '秋C
+
+    春季休業中'
   name: 現代金融概論
   period: 集中
-  remarks: '1/6,1/20,1/27,2/3,2/10
+  remarks: '1/6,1/20,1/27,2/3,2/17
 
     オンライン(対面併用型)'
   requirement_subject_name: 現代金融概論
@@ -222170,7 +222114,7 @@
     To help promote the TISS Program’s objective of developing global citizens who
     can respond to the needs of a global society.'
   credits: '2.0'
-  data_update_date: '2026-04-20 15:50:18'
+  data_update_date: '2026-12-01 14:21:19'
   english_name: Globalization and Development
   enrollment_application: △
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -223161,7 +223105,7 @@
 
     This course will be conducted in English.'
   credits: '2.0'
-  data_update_date: '2025-12-24 16:10:38'
+  data_update_date: '2026-12-02 09:53:31'
   english_name: International Financial Institutions and Economic Development in Southeast
     Asia
   enrollment_application: ''
@@ -226317,7 +226261,7 @@
     fosters engagement, empowers and inspires students, and provides a sound basis
     for further study.'
   credits: '2.0'
-  data_update_date: '2026-04-20 15:50:57'
+  data_update_date: '2026-12-01 14:04:07'
   english_name: Contemporary World Politics
   enrollment_application: ×
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -226347,7 +226291,7 @@
     from "pen&paper", pseudocode, algorithms, data types, basic control structures
     etc.
   credits: '2.0'
-  data_update_date: '2023-12-28 11:03:42'
+  data_update_date: '2026-12-01 12:11:11'
   english_name: Introduction to Programming
   enrollment_application: △
   enrollment_requirements: ''
@@ -226568,7 +226512,7 @@
     etc. The students are encouraged to express and defend their opinions openly and
     actively, as well as propose issues to be discussed.
   credits: '2.0'
-  data_update_date: '2026-10-08 10:08:25'
+  data_update_date: '2026-12-01 13:25:44'
   english_name: Academic Discussion Seminar
   enrollment_application: △
   enrollment_requirements: ''
@@ -226635,7 +226579,7 @@
     behavior of consumers and business firms, and understand how the market system
     operates at both microeconomic and macroeconomic levels.   '
   credits: '2.0'
-  data_update_date: '2023-12-28 11:15:14'
+  data_update_date: '2026-12-01 12:05:53'
   english_name: Introduction to Economics
   enrollment_application: ×
   enrollment_requirements: ''
@@ -226807,7 +226751,7 @@
     The lessons will present the birth and evolution of the civil law, common law,
     Islamic law and of other traditions, according to the interest of the participants.'
   credits: '2.0'
-  data_update_date: '2023-12-28 11:18:57'
+  data_update_date: '2026-12-01 12:09:49'
   english_name: 'Comparative Law I: Legal Traditions and Cultures'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -226830,7 +226774,7 @@
     \ of comparative law. \nThe second part provides an overview of several methodological\
     \ issues and of comparative methods in law."
   credits: '2.0'
-  data_update_date: '2024-12-16 16:00:53'
+  data_update_date: '2026-12-01 12:10:10'
   english_name: 'Comparative Law II: History and Methods'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -226854,7 +226798,7 @@
     The lessons will cover modern legal history, constitutional law, private law,
     criminal law, family law and other areas.'
   credits: '2.0'
-  data_update_date: '2024-01-31 11:48:54'
+  data_update_date: '2026-12-01 12:10:35'
   english_name: 'Japanese Law I: Introduction to Japanese Law'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -226877,7 +226821,7 @@
     \ provides an overview of the most important cases decided by the Supreme Court\
     \ of Japan."
   credits: '2.0'
-  data_update_date: '2024-12-27 16:30:07'
+  data_update_date: '2026-12-01 12:10:55'
   english_name: 'Japanese Law II: The Supreme Court of Japan'
   enrollment_application: ''
   enrollment_requirements: ''
@@ -227019,7 +226963,7 @@
 
     This course will be conducted in English.'
   credits: '2.0'
-  data_update_date: '2025-12-24 16:10:38'
+  data_update_date: '2026-12-02 09:53:31'
   english_name: International Financial Institutions and Economic Development in Southeast
     Asia
   enrollment_application: ×
@@ -227238,7 +227182,7 @@
     To help promote the TISS Program’s objective of developing global citizens who
     can respond to the needs of a global society.'
   credits: '2.0'
-  data_update_date: '2026-04-20 15:50:18'
+  data_update_date: '2026-12-01 14:21:19'
   english_name: Globalization and Development
   enrollment_application: △
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -227457,7 +227401,7 @@
     of international law such as environmental law, law of the sea, human rights law,
     and water law.
   credits: '2.0'
-  data_update_date: '2024-12-26 13:35:39'
+  data_update_date: '2026-12-02 13:29:34'
   english_name: International Polar Law
   enrollment_application: △
   enrollment_requirements: ''
@@ -227710,7 +227654,7 @@
     enhance victims' recovery. Further, we will discuss culture influence on our perception
     towards family violence issues.
   credits: '1.0'
-  data_update_date: '2026-05-19 10:43:53'
+  data_update_date: '2026-12-01 14:20:58'
   english_name: Psychology of Family Violence
   enrollment_application: ×
   enrollment_requirements: 受講前に授業担当教員に連絡し受講許可を得る事
@@ -240896,7 +240840,7 @@
 - class_id: EC14212
   class_outline: 応用生命化学コースに関係する様々な分野の英文教科書・学術論文をテキストとした講読を通して,専門分野の英文読解能力を養う。さらに,国際会議での発表や英語学術論文を作成するための論理構成力・手法を学ぶ。
   credits: '1.0'
-  data_update_date: '2026-11-04 15:47:40'
+  data_update_date: '2026-12-02 17:02:28'
   english_name: English for Specialized Subjects II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -241591,7 +241535,7 @@
 - class_id: EC24051
   class_outline: 土地資源を主な生産・生活手段としてきた農山村社会は,戦後の経済成長にともなって大きな変動をとげている。この講義では,農山村社会の構造的な特徴と変動過程について理論的・実証的に考察し,現代日本社会および地域社会に内在する農山村的特質と,農山村社会の再構築について論じる。
   credits: '2.0'
-  data_update_date: '2026-10-13 13:26:33'
+  data_update_date: '2026-12-02 17:13:56'
   english_name: Rural Sociology
   enrollment_application: △
   enrollment_requirements: ''
@@ -241854,7 +241798,7 @@
 - class_id: EC25071
   class_outline: 森林の持続可能な管理・利用に向けた方策を検討すべく,森林資源の態様や変化,林産物の生産・消費と流通・貿易,市場の失敗や経済評価,木材産業等に関して理論的実証的に講述する。
   credits: '2.0'
-  data_update_date: '2026-01-13 16:18:53'
+  data_update_date: '2026-12-02 17:18:47'
   english_name: Forest Resource Economics
   enrollment_application: ''
   enrollment_requirements: ''
@@ -246895,7 +246839,7 @@
 - class_id: EE31461
   class_outline: 本講義では,非常勤講師による最近の地球進化学に関わる様々な研究成果について紹介する.
   credits: '1.0'
-  data_update_date: '2026-11-13 06:00:58'
+  data_update_date: '2026-12-01 09:23:52'
   english_name: Special Lecture on Geology II
   enrollment_application: ×
   enrollment_requirements: ''
@@ -246914,7 +246858,7 @@
   short_term_students_requirements: ''
   standard_course_year: 3・4
   subject_code: EE31461
-  teaching_staff: 田中 康平
+  teaching_staff: 田中 康平,堤 之恭
 - class_id: EE31471
   class_outline: 本講義では,非常勤講師による最近の地球進化学に関わる様々な研究成果について紹介する.
   credits: '1.0'
@@ -248274,7 +248218,7 @@
     only Japanese vegetation but also vegetation throughout the world such as tropical
     forests and deserts.
   credits: '1.0'
-  data_update_date: '2026-11-16 18:20:33'
+  data_update_date: '2026-11-30 09:18:53'
   english_name: Vegetation Ecology
   enrollment_application: ''
   enrollment_requirements: ''
@@ -248573,7 +248517,7 @@
     and the discussion on some selected  topics will be treated as more advanced understanding
     of present status of soils in the changing world.
   credits: '2.0'
-  data_update_date: '2025-12-15 15:15:22'
+  data_update_date: '2026-11-30 09:21:02'
   english_name: Soil Science
   enrollment_application: ''
   enrollment_requirements: ''
@@ -249944,7 +249888,7 @@
   enrollment_application: ×
   enrollment_requirements: ''
   method: '1'
-  module: 通年
+  module: 秋C
   name: 地球学特論D
   period: 集中
   remarks: '2026年開講予定.英語プログラム(地球科学)の学生を優先する.英語プログラム以外の学生は講師の許可が必要.最大20名.
@@ -249952,6 +249896,8 @@
     2026年度より3年おき開講。
 
     英語で授業。
+
+    1/28-1/29
 
     対面'
   requirement_subject_name: 地球学特論D
@@ -250330,7 +250276,7 @@
     course will focus on hands-on field techniques for data gathering (observation,
     measurement, and others), mapping, and data analysis.
   credits: '1.5'
-  data_update_date: '2026-10-08 15:36:22'
+  data_update_date: '2026-11-30 09:19:05'
   english_name: Field Work in Geoenvironmental Science III
   enrollment_application: ×
   enrollment_requirements: ''
@@ -250344,7 +250290,7 @@
 
     英語で授業。
 
-    2/7-2/10
+    1/18, 2/3, 2/7-2/10
 
     対面'
   requirement_subject_name: 地球環境学野外実験III
@@ -267080,7 +267026,7 @@
 - class_id: FG45781
   class_outline: 工学分野における電磁力応用の基礎について学ぶ。電気・力学系、電磁流体力学(MHD)、MHD加速・発電などの基礎を理解する。
   credits: '2.0'
-  data_update_date: '2024-12-25 17:31:58'
+  data_update_date: '2026-12-02 18:46:51'
   english_name: Electromagnetics Engineering
   enrollment_application: ''
   enrollment_requirements: ''
@@ -267412,7 +267358,7 @@
 - class_id: FG46821
   class_outline: 世界が持続可能な発展を遂げていくためには経済成長の中で、省資源と環境保全を図る社会を築いていくことが求められている。本講義では、世界およびわが国のエネルギー・環境問題を、資源、経済、環境の点から多角的・総合的に理解し、エネルギー・環境面から持続可能な社会発展の方向性とこれを実現するための技術開発のあり方について学ぶ。
   credits: '2.0'
-  data_update_date: '2026-01-28 15:17:35'
+  data_update_date: '2026-12-02 19:02:51'
   english_name: Introduction to Energy Studies
   enrollment_application: ''
   enrollment_requirements: ''
@@ -268066,7 +268012,7 @@
 - class_id: FG55761
   class_outline: 工学分野における電磁力応用の基礎について学ぶ。電気・力学系、電磁流体力学(MHD)、MHD加速・発電などの基礎を理解する。
   credits: '2.0'
-  data_update_date: '2024-12-25 17:31:58'
+  data_update_date: '2026-12-02 18:46:51'
   english_name: Electromagnetics Engineering
   enrollment_application: ''
   enrollment_requirements: ''
@@ -268263,7 +268209,7 @@
 - class_id: FG56821
   class_outline: 世界が持続可能な発展を遂げていくためには経済成長の中で、省資源と環境保全を図る社会を築いていくことが求められている。本講義では、世界およびわが国のエネルギー・環境問題を、資源、経済、環境の点から多角的・総合的に理解し、エネルギー・環境面から持続可能な社会発展の方向性とこれを実現するための技術開発のあり方について学ぶ。
   credits: '2.0'
-  data_update_date: '2026-01-28 15:17:35'
+  data_update_date: '2026-12-02 19:02:51'
   english_name: Introduction to Energy Studies
   enrollment_application: ''
   enrollment_requirements: ''
@@ -276067,7 +276013,7 @@
 - class_id: GC12401
   class_outline: ソフトウェアを書く上で基本となるデータ構造とアルゴリズムの考え方について学ぶ。線形構造, 木構造, グラフ構造, データ整列, データ探索について学習する。
   credits: '2.0'
-  data_update_date: '2026-11-06 09:58:32'
+  data_update_date: '2026-12-02 17:27:45'
   english_name: Data Structures and Algorithms
   enrollment_application: ''
   enrollment_requirements: ''
@@ -276241,7 +276187,7 @@
 - class_id: GC21601
   class_outline: 数学のコンピュータサイエンスへの応用として,これまで習得してきた微分積分,線形代数を離散的に計算するための手法を講義する.多くの問題が数学によりモデル化されている中で,それを如何にしてコンピュータを用いて計算するのか,という点を中心として応用例や実際のアルゴリズム等も示しながら解説する.
   credits: '2.0'
-  data_update_date: '2022-09-02 10:55:10'
+  data_update_date: '2026-12-04 12:01:32'
   english_name: Mathematics for Informatics C
   enrollment_application: ''
   enrollment_requirements: ''
@@ -285743,7 +285689,7 @@
   class_outline: "複雑化する生命医科学の現場では、自身が取り組む課題や状況変化に応じて、教育課程や現場で教わっていない新たな知識やスキルを習得する必要がある。その際、オンラインのコンテンツやツールの活用は多いに助けになる。今や、インターネット上の動画教材などのオンラインコンテンツの充実により、知識・スキルへのアクセスが容易になった。加えて、ウェブ上で利用が可能なウェブツール・ウェブサーバーやフリーソフトウェアといった「ツール」を活用することで、自らが利用できる技術の幅が広がっている。\n\
     \ この授業では、特にバイオインフォマティクス・データサイエンス・AIの活用を例に、オンラインのツール・コンテンツについての概要や意義を理解するとともに、実践も交えつつ主体的に活用する態度を体得することを目的とする。"
   credits: '1.0'
-  data_update_date: '2024-12-05 21:25:09'
+  data_update_date: '2026-12-01 11:50:07'
   english_name: Practical Applications of Online Content and Tools
   enrollment_application: ×
   enrollment_requirements: ''
@@ -286605,7 +286551,7 @@
     \ will discuss the contents of the materials provided and students will take short\
     \ tests."
   credits: '1.0'
-  data_update_date: '2026-08-03 04:16:35'
+  data_update_date: '2026-12-01 11:51:50'
   english_name: Genetic Testing and Chromosome Analysis
   enrollment_application: ×
   enrollment_requirements: ''
@@ -287433,7 +287379,7 @@
     this course. First, we discuss what global issues are and share a basic perspective.
     It then considers specific issues based on sustainable development goals (SDGs).
   credits: '3.0'
-  data_update_date: '2025-09-19 15:45:37'
+  data_update_date: '2026-12-01 14:10:42'
   english_name: General Introduction to Global Issues
   enrollment_application: ''
   enrollment_requirements: ''
@@ -287445,7 +287391,9 @@
   period: '月・金1,2
 
     月1,2'
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     主専攻必修科目。
 
@@ -287466,7 +287414,7 @@
     this, they will acquire fundamental literacy and skills for observing, understanding,
     and expressing objects and concepts.
   credits: '3.0'
-  data_update_date: '2026-09-15 09:35:49'
+  data_update_date: '2026-12-01 14:11:34'
   english_name: Methodology for Global Issues
   enrollment_application: ×
   enrollment_requirements: ''
@@ -287474,7 +287422,9 @@
   module: 秋AB
   name: Methodology for Global Issues
   period: 水2-4
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     主専攻必修科目。
 
@@ -287669,7 +287619,7 @@
     learn examples to deepen insights on actual global issues through lectures by
     experts.
   credits: '3.0'
-  data_update_date: '2026-10-16 12:04:02'
+  data_update_date: '2026-12-01 14:12:13'
   english_name: Literacy in Global Issues (Environment)
   enrollment_application: ''
   enrollment_requirements: ''
@@ -287679,7 +287629,9 @@
   period: '火1,2
 
     集中'
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     10/6-12/22
 
@@ -287706,7 +287658,7 @@
     knowledge from lecture to understand problems and suggest solution for target
     area. Lastly, students will present the achievement of group work.
   credits: '6.0'
-  data_update_date: '2026-10-16 11:53:38'
+  data_update_date: '2026-12-01 14:09:18'
   english_name: Seminars on Global Issues A-I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -287718,7 +287670,9 @@
     金5,6
 
     応談'
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     主専攻必修科目。
 
@@ -287841,7 +287795,7 @@
     social diversity-inclusion as well as human health-wellbeing. Taking concrete
     examples, students can deepen basic knowledge of the global governance and well-being.
   credits: '3.0'
-  data_update_date: '2026-10-16 12:06:19'
+  data_update_date: '2026-12-01 14:12:57'
   english_name: Literacy in Global Issues (Human)
   enrollment_application: ''
   enrollment_requirements: ''
@@ -287853,7 +287807,9 @@
     火5,6
 
     木1,2'
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     主専攻必修科目。
 
@@ -287883,7 +287839,7 @@
     \ multiple fields and formulate an initial solution, action plan, and/or research\
     \ idea for a real-world global issue."
   credits: '6.0'
-  data_update_date: '2026-10-16 11:58:19'
+  data_update_date: '2026-12-01 14:09:57'
   english_name: Seminars on Global Issues B-I
   enrollment_application: ''
   enrollment_requirements: ''
@@ -287893,7 +287849,9 @@
   period: '水4,5
 
     金4,5'
-  remarks: '英語で授業。
+  remarks: 'Number of non-BPGI students: up to 10
+
+    英語で授業。
 
     主専攻必修科目。
 
@@ -288974,7 +288932,7 @@
 - class_id: W150271
   class_outline: 競技力を高めるための食生活、および健康の維持増進と食生活について学ぶ
   credits: '1.0'
-  data_update_date: '2026-10-13 15:15:36'
+  data_update_date: '2026-12-02 09:45:41'
   english_name: Exercise NutritionII
   enrollment_application: ''
   enrollment_requirements: ''
@@ -288991,7 +288949,7 @@
   short_term_students_requirements: ''
   standard_course_year: '2'
   subject_code: W650401
-  teaching_staff: 麻見 直美,下山 寛之,矢島 克彦
+  teaching_staff: 麻見 直美,下山 寛之,矢島 克彦,内沢 彰子
 - class_id: W150291
   class_outline: スポーツ界の暗部ともいうべきドーピング。わが国は国際的にはドーピング違反は少ないものの,年間数件の陽性がみられる。ドーピングの現状,歴史,注意点などについて解説する。
   credits: '1.0'
@@ -289334,7 +289292,7 @@
 - class_id: W160381
   class_outline: スポーツ・体育・健康に関する多様な専門領域で活躍している社会人との交流と、具体的な進路の検討および就職への準備を通して、自己と社会に関する理解を深め、自分の将来やキャリアについて実践的に考える。
   credits: '1.0'
-  data_update_date: '2026-11-19 22:56:43'
+  data_update_date: '2026-12-02 09:44:34'
   english_name: Career Development with Sport B
   enrollment_application: ''
   enrollment_requirements: ''
@@ -289353,7 +289311,7 @@
   short_term_students_requirements: ''
   standard_course_year: '2'
   subject_code: W852001
-  teaching_staff: 川村 卓,仲澤 眞,秋山 央,雨宮 怜,成? 和弥
+  teaching_staff: 川村 卓,仲澤 眞,秋山 央,雨宮 怜,成? 和弥,原口 一
 - class_id: W160405
   class_outline: 介護予防(要介護化予防)の考え方や介護保険制度について理解を深めるとともに、運動を通じた高齢者への支援の仕方を身につける。
   credits: '1.0'
@@ -292894,7 +292852,7 @@
 - class_id: W890051
   class_outline: 運動・スポーツと栄養・食生活の基礎を学ぶ
   credits: '1.0'
-  data_update_date: '2026-10-09 15:55:39'
+  data_update_date: '2026-12-02 09:45:16'
   english_name: Exercise Nutrition
   enrollment_application: ''
   enrollment_requirements: ''
@@ -292913,7 +292871,7 @@
   short_term_students_requirements: ''
   standard_course_year: '1'
   subject_code: W840401
-  teaching_staff: 麻見 直美,下山 寛之,海老名 慧
+  teaching_staff: 麻見 直美,下山 寛之,海老名 慧,内沢 彰子
 - class_id: W890061
   class_outline: 身体運動を力学的に考えるための基礎となる諸法則を説明し,バイオメカニクス的観点から運動を分析する基礎的知識を講義する。
   credits: '1.0'
